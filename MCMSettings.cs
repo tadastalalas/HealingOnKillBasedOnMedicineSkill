@@ -19,7 +19,7 @@ namespace HealingOnKillBasedOnMedicineSkill
         public override string FormatType
         { get { return "json2"; } }
 
-        [SettingPropertyBool("{=HOKBOMS_qwsYu}Healing on enemy killed", Order = 0, RequireRestart = false, HintText = "{=HOKBOMS_YikUB}Enable/Disable this modification. [Default: Enabled]")]
+        [SettingPropertyBool("{=HOKBOMS_qwsYu}Healing on enemy killed", Order = 0, RequireRestart = false, HintText = "{=HOKBOMS_YikUB}Enable/Disable this modification.\nKnocking down a hero heals x2; killing (not just knocking out) heals a further x2. [Default: Enabled]")]
         [SettingPropertyGroup("{=HOKBOMS_mfxHR}Main modification settings", GroupOrder = 0)]
         public bool EnableHealingOnEnemyKill { get; set; } = true;
 
@@ -31,7 +31,7 @@ namespace HealingOnKillBasedOnMedicineSkill
         [SettingPropertyGroup("{=HOKBOMS_mfxHR}Main modification settings", GroupOrder = 0)]
         public int MaxMedSkillThreshold { get; set; } = 300;
 
-        [SettingPropertyInteger("{=HOKBOMS_ccEcT}Maximum healing amount", 1, 20, "0", Order = 3, RequireRestart = false, HintText = "{=HOKBOMS_WvB9h}Maximum health amount that a hero can be healed on enemy kill when his medicine skill reaches 'Medicine skill threshold'. [Default: 10]")]
+        [SettingPropertyInteger("{=HOKBOMS_ccEcT}Maximum healing amount", 1, 20, "0", Order = 3, RequireRestart = false, HintText = "{=HOKBOMS_WvB9h}Base healing amount at 'Medicine skill threshold', before multipliers. Hero/NPC multipliers, knocking down a hero (x2) and an outright kill (x2) are applied on top and can exceed this. [Default: 10]")]
         [SettingPropertyGroup("{=HOKBOMS_mfxHR}Main modification settings", GroupOrder = 0)]
         public int MaxHPToHeal { get; set; } = 10;
 
@@ -51,13 +51,17 @@ namespace HealingOnKillBasedOnMedicineSkill
         [SettingPropertyGroup("{=HOKBOMS_RTLLF}Medicine skill progression adjustments", GroupOrder = 1)]
         public bool AllHeroesRecieveMedicineExpWhenWounded { get; set; } = true;
 
-        [SettingPropertyBool("{=HOKBOMS_jqX8e}Use learning rate modifier", Order = 1, RequireRestart = false, HintText = "{=HOKBOMS_bZ2sg}Calculated experience will go through learning rate modifier as intended by the game. If disabled, heroes will get raw calculated experience as it is (as if learning rate is x1). [Default: Disabled]")]
+        [SettingPropertyBool("{=HOKBOMS_jqX8e}Use learning rate modifier", Order = 1, RequireRestart = false, HintText = "{=HOKBOMS_bZ2sg}Calculated experience goes through the hero's learning rate (focus/attributes) and also grants character-level XP, as in vanilla. If disabled, learning rate and character-level XP are skipped; global XP multipliers still apply. [Default: Disabled]")]
         [SettingPropertyGroup("{=HOKBOMS_RTLLF}Medicine skill progression adjustments", GroupOrder = 1)]
         public bool UseLearningRateModifier { get; set; } = false;
 
         [SettingPropertyInteger("{=HOKBOMS_73qfZ}Experience percentage divisor", 20, 400, "0", Order = 2, RequireRestart = false, HintText = "{=HOKBOMS_QJk86}(Medicine skill threshold / Current hero's medicine skill) / Experience percentage divisor = Percentage to earn experience for hero's medicine skill. [Default: 200]")]
         [SettingPropertyGroup("{=HOKBOMS_RTLLF}Medicine skill progression adjustments", GroupOrder = 1)]
         public int ExpPercentageDivisor { get; set; } = 200;
+        
+        [SettingPropertyInteger("{=HOKBOMS_Mxph1}Maximum experience per hour (%)", 1, 100, "0", Order = 3, RequireRestart = false, HintText = "{=HOKBOMS_Mxph2}Caps medicine experience earned per hour to this percentage of one skill level. Stops very low-skill heroes gaining several levels per hour. [Default: 10]")]
+        [SettingPropertyGroup("{=HOKBOMS_RTLLF}Medicine skill progression adjustments", GroupOrder = 1)]
+        public int MaxExpPercentPerHour { get; set; } = 10;
 
         [SettingPropertyBool("{=HOKBOMS_rZdVS}Show healing information", Order = 0, RequireRestart = false, HintText = "{=HOKBOMS_O9bNV}Shows which specific hero kills an enemy and how much health he heals after kill.\nAlso shows calculated floating number which is rounded to determine actual healing amount in integer number.\nFormula: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Default: Disabled]")]
         [SettingPropertyGroup("{=HOKBOMS_q6hG1}Debug settings", GroupOrder = 2)]

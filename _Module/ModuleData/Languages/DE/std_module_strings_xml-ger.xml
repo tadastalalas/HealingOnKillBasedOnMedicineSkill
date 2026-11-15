@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="Heilung bei Tötung basierend auf der Medizinfertigkeit" />
 		<string id="HOKBOMS_mfxHR" text="Hauptänderungseinstellungen" />
 		<string id="HOKBOMS_qwsYu" text="Heilung bei getötetem Feind" />
-		<string id="HOKBOMS_YikUB" text="Aktivieren/Deaktivieren Sie diese Änderung. [Standard: Aktiviert]" />
+		<string id="HOKBOMS_YikUB" text="Aktivieren/Deaktivieren Sie diese Änderung.\nDas Niederschlagen eines Helden heilt x2; eine Tötung (nicht nur Bewusstlosigkeit) heilt zusätzlich x2. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_UkXap" text="Schwelle für die Fertigkeit in der Medizin" />
 		<string id="HOKBOMS_d0Tuf" text="Maximale Heilfähigkeit, wenn die Heilung nicht mehr zunimmt.\nAuf dieser Fähigkeitsstufe wird der Held durch die Einstellung „Maximale Heilungsmenge“ weiter unten geheilt. [Standard: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maximale Heilungsmenge" />
-		<string id="HOKBOMS_WvB9h" text="Maximale Gesundheitsmenge, die ein Held durch die Tötung eines Gegners heilen kann, wenn seine Medizinfertigkeit den „Medizinfertigkeitsschwellenwert“ erreicht. [Standard: 10]" />
+		<string id="HOKBOMS_WvB9h" text="Basisheilung beim „Medizinfertigkeitsschwellenwert“, vor Multiplikatoren. Helden-/NPC-Multiplikatoren, das Niederschlagen eines Helden (x2) und eine Tötung (x2) werden darauf angewendet und können diesen Wert überschreiten. [Standard: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Benachrichtigung „Held gegen Held“ auf dem Bildschirm anzeigen" />
 		<string id="HOKBOMS_DnQYP" text="Zeigt eine Benachrichtigung auf dem Bildschirm an, wenn ein Held einen anderen Helden niederstreckt. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_RTLLF" text="Anpassungen des Fortschritts der Medizinfertigkeiten" />
 		<string id="HOKBOMS_Lc0vb" text="Sammeln Sie Medizinerfahrung beim Heilen" />
 		<string id="HOKBOMS_3gKf6" text="Jeder lebende Held im Spiel erhält Erfahrung in der Heilkunst, wenn er nach einem Kampf seine Wunden heilt. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_jqX8e" text="Lernratenmodifikator verwenden" />
-		<string id="HOKBOMS_bZ2sg" text="Berechnete Erfahrung wird wie vom Spiel vorgesehen durch den Lernratenmodifikator gehen. Wenn deaktiviert, erhalten Helden die rohe berechnete Erfahrung so, wie sie ist (als ob die Lernrate x1 wäre). [Standard: Deaktiviert]" />
+		<string id="HOKBOMS_bZ2sg" text="Die berechnete Erfahrung geht durch die Lernrate des Helden (Fokus/Attribute) und gewährt wie im Originalspiel auch Charakterstufen-EP. Wenn deaktiviert, werden Lernrate und Charakterstufen-EP übersprungen; globale EP-Multiplikatoren gelten weiterhin. [Standard: Deaktiviert]" />
 		<string id="HOKBOMS_73qfZ" text="Erfahrungsprozentsatzteiler" />
 		<string id="HOKBOMS_QJk86" text="(Schwellenwert der Medizinfertigkeit / Aktuelle Medizinfertigkeit des Helden) / Erfahrungsprozentsatz-Divisor = Prozentsatz, um Erfahrung für die Medizinfertigkeit des Helden zu erhalten. [Standard: 200]" />
+		<string id="HOKBOMS_Mxph1" text="Maximale Erfahrung pro Stunde (%)" />
+		<string id="HOKBOMS_Mxph2" text="Begrenzt die pro Stunde erhaltene Medizinerfahrung auf diesen Prozentsatz einer Fertigkeitsstufe. Verhindert, dass Helden mit sehr niedriger Fertigkeit mehrere Stufen pro Stunde erhalten. [Standard: 10]" />
 		<string id="HOKBOMS_q6hG1" text="Debug-Einstellungen" />
 		<string id="HOKBOMS_rZdVS" text="Heilungsinformationen anzeigen" />
 		<string id="HOKBOMS_O9bNV" text="Zeigt an, welcher bestimmte Held einen Gegner tötet und wie viel Gesundheit er nach dem Kill heilt.\nZeigt auch eine berechnete Gleitkommazahl an, die gerundet wird, um die tatsächliche Heilungsmenge in einer Ganzzahl zu bestimmen.\nFormel: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Standard: Deaktiviert]" />

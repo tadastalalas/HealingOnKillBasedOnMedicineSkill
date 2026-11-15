@@ -1,5 +1,6 @@
 ﻿using MCM.Abstractions.Base.Global;
 using TaleWorlds.CampaignSystem;
+using TaleWorlds.CampaignSystem.Party;
 using TaleWorlds.Core;
 using TaleWorlds.Library;
 using TaleWorlds.Localization;
@@ -8,7 +9,8 @@ namespace HealingOnKillBasedOnMedicineSkill
 {
     public class GiveMedicineExpForWoundedHeroes : CampaignBehaviorBase
     {
-        private readonly MCMSettings settings = AttributeGlobalSettings<MCMSettings>.Instance ?? new MCMSettings();
+        private static MCMSettings? fallback;
+        private static MCMSettings Settings => AttributeGlobalSettings<MCMSettings>.Instance ?? (fallback ??= new MCMSettings());
 
         public override void RegisterEvents() => CampaignEvents.HourlyTickEvent.AddNonSerializedListener(this, OnHourlyTick);
 
@@ -16,21 +18,36 @@ namespace HealingOnKillBasedOnMedicineSkill
 
         private void OnHourlyTick()
         {
-            if (!settings.AllHeroesRecieveMedicineExpWhenWounded)
+            if (!Settings.AllHeroesRecieveMedicineExpWhenWounded)
                 return;
 
-            foreach (Hero hero in Hero.AllAliveHeroes)
+            int comesOfAge = Campaign.Current.Models.AgeModel.HeroComesOfAge;
+            MBReadOnlyList<Hero> heroes = Hero.AllAliveHeroes;
+            for (int i = 0; i < heroes.Count; i++)
             {
-                if (!hero.IsHealthFull())
+                Hero hero = heroes[i];
+                if (hero.Age < comesOfAge || hero.IsHealthFull())
+                    continue;
+
+                PartyBase? prisonerOf = hero.PartyBelongedToAsPrisoner;
+                MobileParty? party = hero.PartyBelongedTo;
+
+                if (prisonerOf != null)
                 {
-                    if (hero.PartyBelongedTo != null || hero.PartyBelongedToAsPrisoner != null)
-                    {
-                        GrantMedicineExpToHero(hero);
-                    }
-                    else if (hero.IsPrisoner && hero.CurrentSettlement != null)
-                    {
+                    // Vanilla heals captives only up to WoundedHealthLimit.
+                    if (hero.HitPoints < hero.WoundedHealthLimit && prisonerOf.MapEvent == null)
                         GrantMedicineExpToHero(hero, 0.5f);
-                    }
+                }
+                else if (party != null)
+                {
+                    if (party.Party.MapEvent == null && party.Party.HealingRateForMemberHeroes > 0f)
+                        GrantMedicineExpToHero(hero);
+                }
+                else if (hero.Clan != null && !hero.Clan.IsBanditFaction
+                                           && hero.HeroState != Hero.CharacterStates.NotSpawned
+                                           && hero.HeroState != Hero.CharacterStates.Disabled)
+                {
+                    GrantMedicineExpToHero(hero);
                 }
             }
         }
@@ -40,13 +57,13 @@ namespace HealingOnKillBasedOnMedicineSkill
             if (hero == null || Campaign.Current?.Models?.CharacterDevelopmentModel == null)
                 return;
 
-            int medSkillThreshold = settings.MaxMedSkillThreshold;
+            int medSkillThreshold = Settings.MaxMedSkillThreshold;
             int retrievedCurrentMedSkill = hero.GetSkillValue(DefaultSkills.Medicine);
 
             if (retrievedCurrentMedSkill < 0)
                 retrievedCurrentMedSkill = 0;
 
-            int expNeededForFullMedLevel = Campaign.Current.Models.CharacterDevelopmentModel.GetXpAmountForSkillLevelChange(hero, DefaultSkills.Medicine, 1);
+            int xpForOneMedLevel = Campaign.Current.Models.CharacterDevelopmentModel.GetXpAmountForSkillLevelChange(hero, DefaultSkills.Medicine, 1);
 
             if (retrievedCurrentMedSkill > medSkillThreshold)
                 retrievedCurrentMedSkill = medSkillThreshold;
@@ -54,25 +71,17 @@ namespace HealingOnKillBasedOnMedicineSkill
             if (retrievedCurrentMedSkill == 0)
                 retrievedCurrentMedSkill = 1;
 
-            float calculatedFloat = ((float)medSkillThreshold / (float)retrievedCurrentMedSkill) / (float)settings.ExpPercentageDivisor;
-            float expToAdd = (expNeededForFullMedLevel * calculatedFloat) * expMultiplier;
-            float percent = (expToAdd / expNeededForFullMedLevel) * 100;
-            if (settings.UseLearningRateModifier)
+            float calculatedFloat = TaleWorlds.Library.MathF.Min(
+                ((float)medSkillThreshold / retrievedCurrentMedSkill) / Settings.ExpPercentageDivisor,
+                Settings.MaxExpPercentPerHour / 100f);
+            float expToAdd = (xpForOneMedLevel * calculatedFloat) * expMultiplier;
+            float percent = (expToAdd / xpForOneMedLevel) * 100;
+            if (Settings.UseLearningRateModifier)
                 hero.AddSkillXp(DefaultSkills.Medicine, expToAdd);
             else
                 hero.HeroDeveloper.AddSkillXp(DefaultSkills.Medicine, expToAdd, false, true);
-            if (settings.ShowMedicineExperienceInformation)
-                DisplayHeroGotMedicineExpMessage(hero, expToAdd, percent, retrievedCurrentMedSkill, expNeededForFullMedLevel);
-        }
-
-        private bool HasFood(Hero hero)
-        {
-            foreach (ItemRosterElement element in hero.PartyBelongedTo.ItemRoster)
-            {
-                if (element.EquipmentElement.Item != null && element.EquipmentElement.Item.IsFood)
-                    return true;
-            }
-            return false;
+            if (Settings.ShowMedicineExperienceInformation)
+                DisplayHeroGotMedicineExpMessage(hero, expToAdd, percent, retrievedCurrentMedSkill, xpForOneMedLevel);
         }
 
         private void DisplayHeroGotMedicineExpMessage(Hero hero, float expAmount, float percent, int currentMedSkill, int expNeededForFullMedLevel)
