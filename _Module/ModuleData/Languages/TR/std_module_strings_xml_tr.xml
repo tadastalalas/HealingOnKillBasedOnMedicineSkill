@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO}, {AFFECTED_AGENT} adlı kişiyi yere serdi. {HEAL_AMOUNT} HP kurtarıldı." />
-		<string id="HOKBOMS_1ccm4" text="{HERO}, {AFFECTED_AGENT} adlı kişiyi yere serdi. + {HEAL_AMOUNT} HP.\nTıp becerisi: {MED_SKILL}. Float: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} Tıp becerisi deneyimi kazandı: {MED_EXP} ({EXP_PERC} %)\nToplamda gereken deneyim: {MED_EXP_NEED}\nTıp becerisi: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="Tıp Becerisine Dayalı Öldürme Üzerine İyileşme" />
 		<string id="HOKBOMS_mfxHR" text="Ana değişiklik ayarları" />
 		<string id="HOKBOMS_qwsYu" text="Öldürülen düşmanın iyileşmesi" />
-		<string id="HOKBOMS_YikUB" text="Bu değişikliği etkinleştir/devre dışı bırak.\nBir kahramanı yere sermek x2 iyileştirir; öldürmek (sadece bayıltmak değil) ayrıca x2 iyileştirir. [Varsayılan: Etkin]" />
+		<string id="HOKBOMS_YikUB" text="Bu değişikliği etkinleştir/devre dışı bırak.{newline}Bir kahramanı yere sermek x2 iyileştirir; öldürmek (sadece bayıltmak değil) ayrıca x2 iyileştirir. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_UkXap" text="Tıp beceri eşiği" />
-		<string id="HOKBOMS_d0Tuf" text="İyileştirme durduğunda maksimum ilaç becerisi artar.\nBu beceri seviyesinde kahraman aşağıdaki 'Maksimum iyileştirme miktarı' ayarıyla iyileştirilir. [Varsayılan: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="İyileştirme durduğunda maksimum ilaç becerisi artar.{newline}Bu beceri seviyesinde kahraman aşağıdaki 'Maksimum iyileştirme miktarı' ayarıyla iyileştirilir. [Varsayılan: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maksimum iyileşme miktarı" />
 		<string id="HOKBOMS_WvB9h" text="'Tıp becerisi eşiğinde' çarpanlar öncesi temel iyileştirme miktarı. Kahraman/NPC çarpanları, bir kahramanı yere serme (x2) ve öldürme (x2) bunun üzerine uygulanır ve bu değeri aşabilir. [Varsayılan: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Ekranda kahramana karşı kahraman bildirimini göster" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(Tıp becerisi eşiği / Mevcut kahramanın tıp becerisi) / Deneyim yüzdesi böleni = Kahramanın tıp becerisi için kazanılacak deneyim yüzdesi. [Varsayılan: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Saat başına maksimum deneyim (%)" />
 		<string id="HOKBOMS_Mxph2" text="Saat başına kazanılan tıp deneyimini bir beceri seviyesinin bu yüzdesiyle sınırlar. Çok düşük becerili kahramanların saatte birkaç seviye kazanmasını engeller. [Varsayılan: 10]" />
-		<string id="HOKBOMS_q6hG1" text="Hata ayıklama ayarları" />
-		<string id="HOKBOMS_rZdVS" text="Şifa bilgilerini göster" />
-		<string id="HOKBOMS_O9bNV" text="Hangi belirli kahramanın bir düşmanı öldürdüğünü ve öldürdükten sonra ne kadar can iyileştirdiğini gösterir.\nAyrıca, tam sayı cinsinden gerçek iyileştirme miktarını belirlemek için yuvarlanan hesaplanmış yüzen sayıyı gösterir.\nFormül: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Varsayılan: Devre Dışı]" />
-		<string id="HOKBOMS_h6J6P" text="Tıp deneyimi bilgilerini göster" />
-		<string id="HOKBOMS_1aRZ3" text="Günlükte her saat ilaç becerisi deneyimi kazanan tüm kahramanların ayrıntılı bilgilerini gösterir. [Varsayılan: Devre Dışı]" />
 		<string id="HOKBOMS_AYLgG" text="Minimum 1 sağlık iyileştirmesi" />
 		<string id="HOKBOMS_2fbFj" text="Kahramanın ilaç becerisi çok düşük olsa bile en az 1 can iyileştirmesi. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_5MPXR" text="Ana kahramanın iyileştirme çarpanı" />
 		<string id="HOKBOMS_q46Oj" text="Ana kahramanın iyileştirmesi bu sayı ile çarpılacaktır. Henüz yuvarlanmamışken hesaplanan yüzen sayıyı çarpar, bu nedenle tıp becerisi düşük olduğunda iyileştirmedeki artış önemli olmayacaktır. Yukarıdaki [Maksimum iyileştirme miktarı] kaydırıcısını geçersiz kılar. [Varsayılan: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC kahramanlarının iyileştirme çarpanı" />
 		<string id="HOKBOMS_hoh62" text="NPC kahramanlarının iyileştirmesi bu sayı ile çarpılacaktır. Henüz yuvarlanmamışken hesaplanan yüzen sayıyı çarpar, bu nedenle tıp becerisi düşük olduğunda iyileştirmedeki artış önemli olmayacaktır. Yukarıdaki [Maksimum iyileştirme miktarı] kaydırıcısını geçersiz kılar. [Varsayılan: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="Teknik ayarlar" />
+		<string id="HOKBOMS_Lg4mWb9" text="Hata ayıklama için günlük kaydı" />
+		<string id="HOKBOMS_h8ZpK3v" text="İyileşme ve Tıp deneyimi ayrıntılarını modun logs klasöründeki günlük dosyasına yazar (yalnızca İngilizce). [Varsayılan: Devre dışı]" />
 	</strings>
 </base>

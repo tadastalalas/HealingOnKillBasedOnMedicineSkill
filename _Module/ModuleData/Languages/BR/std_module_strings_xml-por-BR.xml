@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} derrubou {AFFECTED_AGENT}. Recuperou {HEAL_AMOUNT} HP." />
-		<string id="HOKBOMS_1ccm4" text="{HERO} derrubou {AFFECTED_AGENT}. + {HEAL_AMOUNT} HP.\nHabilidade em medicina: {MED_SKILL}. Flutuação: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} obteve experiência em perícia em Medicina: {MED_EXP} ({EXP_PERC} %)\nExperiência necessária no total: {MED_EXP_NEED}\nHabilidade em Medicina: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="Cura ao matar com base na habilidade de medicina" />
 		<string id="HOKBOMS_mfxHR" text="Configurações principais de modificação" />
 		<string id="HOKBOMS_qwsYu" text="Cura em inimigo morto" />
-		<string id="HOKBOMS_YikUB" text="Habilitar/Desabilitar esta modificação.\nDerrubar um herói cura x2; matar (não apenas nocautear) cura mais x2. [Padrão: Habilitado]" />
+		<string id="HOKBOMS_YikUB" text="Habilitar/Desabilitar esta modificação.{newline}Derrubar um herói cura x2; matar (não apenas nocautear) cura mais x2. [Padrão: Habilitado]" />
 		<string id="HOKBOMS_UkXap" text="Limiar de habilidade médica" />
-		<string id="HOKBOMS_d0Tuf" text="Habilidade máxima de medicina quando a cura para de aumentar.\nNeste nível de habilidade, o herói será curado pela configuração 'Quantidade máxima de cura' abaixo. [Padrão: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="Habilidade máxima de medicina quando a cura para de aumentar.{newline}Neste nível de habilidade, o herói será curado pela configuração 'Quantidade máxima de cura' abaixo. [Padrão: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Quantidade máxima de cura" />
 		<string id="HOKBOMS_WvB9h" text="Cura base no 'Limite de habilidade de medicina', antes dos multiplicadores. Os multiplicadores de herói/NPC, derrubar um herói (x2) e uma morte (x2) são aplicados por cima e podem exceder este valor. [Padrão: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Mostrar notificação de herói vs herói na tela" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(Limite de perícia em medicina / Perícia em medicina do herói atual) / Divisor de porcentagem de experiência = Porcentagem para ganhar experiência para a perícia em medicina do herói. [Padrão: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Experiência máxima por hora (%)" />
 		<string id="HOKBOMS_Mxph2" text="Limita a experiência de medicina ganha por hora a esta porcentagem de um nível de habilidade. Impede que heróis com habilidade muito baixa ganhem vários níveis por hora. [Padrão: 10]" />
-		<string id="HOKBOMS_q6hG1" text="Configurações de depuração" />
-		<string id="HOKBOMS_rZdVS" text="Mostrar informações de cura" />
-		<string id="HOKBOMS_O9bNV" text="Mostra qual herói específico mata um inimigo e quanta saúde ele cura após a morte.\nTambém mostra um número flutuante calculado que é arredondado para determinar a quantidade real de cura em número inteiro.\nFórmula: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Padrão: Desativado]" />
-		<string id="HOKBOMS_h6J6P" text="Mostrar informações sobre experiência médica" />
-		<string id="HOKBOMS_1aRZ3" text="Mostra informações detalhadas de todos os heróis no registro, que ganham experiência de habilidade médica a cada hora. [Padrão: Desativado]" />
 		<string id="HOKBOMS_AYLgG" text="Cura mínima de 1 saúde" />
 		<string id="HOKBOMS_2fbFj" text="Cura mínima de 1 de saúde mesmo que o herói tenha habilidade de medicina muito baixa. [Padrão: Habilitado]" />
 		<string id="HOKBOMS_5MPXR" text="Multiplicador de cura do herói principal" />
 		<string id="HOKBOMS_q46Oj" text="A cura do herói principal será multiplicada por este número. Ele multiplica o número flutuante calculado enquanto ele ainda não está arredondado, então quando a habilidade de medicina estiver baixa, o aumento na cura não será substancial. Substitui o controle deslizante [Quantidade máxima de cura] acima. [Padrão: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Multiplicador de cura de heróis NPC" />
 		<string id="HOKBOMS_hoh62" text="A cura dos heróis NPC será multiplicada por este número. Ele multiplica o número flutuante calculado enquanto ele ainda não está arredondado, então quando a habilidade de medicina estiver baixa, o aumento na cura não será substancial. Substitui o controle deslizante [Quantidade máxima de cura] acima. [Padrão: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="Configurações técnicas" />
+		<string id="HOKBOMS_Lg4mWb9" text="Registro para depuração" />
+		<string id="HOKBOMS_h8ZpK3v" text="Grava detalhes de cura e de experiência de Medicina no arquivo de log na pasta logs do mod (somente em inglês). [Padrão: Desativado]" />
 	</strings>
 </base>

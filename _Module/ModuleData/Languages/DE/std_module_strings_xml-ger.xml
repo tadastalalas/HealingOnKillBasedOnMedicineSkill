@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} hat {AFFECTED_AGENT} niedergeschlagen. {HEAL_AMOUNT} HP wiederhergestellt." />
-		<string id="HOKBOMS_1ccm4" text="{HERO} hat {AFFECTED_AGENT} getötet. + {HEAL_AMOUNT} HP.\nMedizin-Fertigkeit: {MED_SKILL}. Float: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} hat Erfahrung im Bereich Medizin: {MED_EXP} ({EXP_PERC} %)\nInsgesamt benötigte Erfahrung: {MED_EXP_NEED}\nMedizin-Fertigkeit: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="Heilung bei Tötung basierend auf der Medizinfertigkeit" />
 		<string id="HOKBOMS_mfxHR" text="Hauptänderungseinstellungen" />
 		<string id="HOKBOMS_qwsYu" text="Heilung bei getötetem Feind" />
-		<string id="HOKBOMS_YikUB" text="Aktivieren/Deaktivieren Sie diese Änderung.\nDas Niederschlagen eines Helden heilt x2; eine Tötung (nicht nur Bewusstlosigkeit) heilt zusätzlich x2. [Standard: Aktiviert]" />
+		<string id="HOKBOMS_YikUB" text="Aktivieren/Deaktivieren Sie diese Änderung.{newline}Das Niederschlagen eines Helden heilt x2; eine Tötung (nicht nur Bewusstlosigkeit) heilt zusätzlich x2. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_UkXap" text="Schwelle für die Fertigkeit in der Medizin" />
-		<string id="HOKBOMS_d0Tuf" text="Maximale Heilfähigkeit, wenn die Heilung nicht mehr zunimmt.\nAuf dieser Fähigkeitsstufe wird der Held durch die Einstellung „Maximale Heilungsmenge“ weiter unten geheilt. [Standard: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="Maximale Heilfähigkeit, wenn die Heilung nicht mehr zunimmt.{newline}Auf dieser Fähigkeitsstufe wird der Held durch die Einstellung „Maximale Heilungsmenge“ weiter unten geheilt. [Standard: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maximale Heilungsmenge" />
 		<string id="HOKBOMS_WvB9h" text="Basisheilung beim „Medizinfertigkeitsschwellenwert“, vor Multiplikatoren. Helden-/NPC-Multiplikatoren, das Niederschlagen eines Helden (x2) und eine Tötung (x2) werden darauf angewendet und können diesen Wert überschreiten. [Standard: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Benachrichtigung „Held gegen Held“ auf dem Bildschirm anzeigen" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(Schwellenwert der Medizinfertigkeit / Aktuelle Medizinfertigkeit des Helden) / Erfahrungsprozentsatz-Divisor = Prozentsatz, um Erfahrung für die Medizinfertigkeit des Helden zu erhalten. [Standard: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Maximale Erfahrung pro Stunde (%)" />
 		<string id="HOKBOMS_Mxph2" text="Begrenzt die pro Stunde erhaltene Medizinerfahrung auf diesen Prozentsatz einer Fertigkeitsstufe. Verhindert, dass Helden mit sehr niedriger Fertigkeit mehrere Stufen pro Stunde erhalten. [Standard: 10]" />
-		<string id="HOKBOMS_q6hG1" text="Debug-Einstellungen" />
-		<string id="HOKBOMS_rZdVS" text="Heilungsinformationen anzeigen" />
-		<string id="HOKBOMS_O9bNV" text="Zeigt an, welcher bestimmte Held einen Gegner tötet und wie viel Gesundheit er nach dem Kill heilt.\nZeigt auch eine berechnete Gleitkommazahl an, die gerundet wird, um die tatsächliche Heilungsmenge in einer Ganzzahl zu bestimmen.\nFormel: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Standard: Deaktiviert]" />
-		<string id="HOKBOMS_h6J6P" text="Informationen zur medizinischen Erfahrung anzeigen" />
-		<string id="HOKBOMS_1aRZ3" text="Zeigt detaillierte Informationen zu allen Helden im Protokoll an, die stündlich Erfahrung in der Heilkunde sammeln. [Standard: Deaktiviert]" />
 		<string id="HOKBOMS_AYLgG" text="Mindestheilung von 1 Gesundheit" />
 		<string id="HOKBOMS_2fbFj" text="Mindestheilung von 1 Gesundheit, selbst wenn der Held zu geringe Heilfertigkeiten hat. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_5MPXR" text="Heilungsmultiplikator des Haupthelden" />
 		<string id="HOKBOMS_q46Oj" text="Die Heilung des Haupthelden wird mit dieser Zahl multipliziert. Sie multipliziert die berechnete Gleitkommazahl, ist aber noch nicht gerundet. Wenn also die Heilfertigkeit niedrig ist, ist die Steigerung der Heilung nicht wesentlich. Überschreibt den Schieberegler [Maximale Heilungsmenge] oben. [Standard: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Heilungsmultiplikator für NPC-Helden" />
 		<string id="HOKBOMS_hoh62" text="Die Heilung von NPC-Helden wird mit dieser Zahl multipliziert. Sie multipliziert die berechnete Gleitkommazahl, ist aber noch nicht gerundet. Wenn also die Medizinfertigkeit niedrig ist, ist die Steigerung der Heilung nicht wesentlich. Überschreibt den Schieberegler [Maximale Heilungsmenge] oben. [Standard: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="Technische Einstellungen" />
+		<string id="HOKBOMS_Lg4mWb9" text="Protokollierung für Debugging" />
+		<string id="HOKBOMS_h8ZpK3v" text="Schreibt Details zu Heilung und Medizin-Erfahrung in die Protokolldatei im logs-Ordner der Mod (nur Englisch). [Standard: Deaktiviert]" />
 	</strings>
 </base>

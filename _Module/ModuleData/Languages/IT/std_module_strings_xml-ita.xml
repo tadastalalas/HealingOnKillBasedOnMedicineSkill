@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} ha atterrato {AFFECTED_AGENT}. Ha recuperato {HEAL_AMOUNT} HP." />
-		<string id="HOKBOMS_1ccm4" text="{HERO} ha atterrato {AFFECTED_AGENT}. + {HEAL_AMOUNT} HP.\nAbilità medica: {MED_SKILL}. Float: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} ha ottenuto esperienza in abilità di medicina: {MED_EXP} ({EXP_PERC} %)\nEsperienza necessaria in totale: {MED_EXP_NEED}\nAbilità di medicina: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="Guarigione all'uccisione basata sull'abilità della medicina" />
 		<string id="HOKBOMS_mfxHR" text="Impostazioni di modifica principali" />
 		<string id="HOKBOMS_qwsYu" text="Guarigione sul nemico ucciso" />
-		<string id="HOKBOMS_YikUB" text="Abilita/disabilita questa modifica.\nAtterrare un eroe cura x2; ucciderlo (non solo stordirlo) cura ulteriormente x2. [Predefinito: Abilitato]" />
+		<string id="HOKBOMS_YikUB" text="Abilita/disabilita questa modifica.{newline}Atterrare un eroe cura x2; ucciderlo (non solo stordirlo) cura ulteriormente x2. [Predefinito: Abilitato]" />
 		<string id="HOKBOMS_UkXap" text="Soglia di abilità in medicina" />
-		<string id="HOKBOMS_d0Tuf" text="Abilità di medicina massima quando la guarigione smette di aumentare.\nA questo livello di abilità l'eroe verrà curato dall'impostazione 'Quantità massima di guarigione' qui sotto. [Predefinito: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="Abilità di medicina massima quando la guarigione smette di aumentare.{newline}A questo livello di abilità l'eroe verrà curato dall'impostazione 'Quantità massima di guarigione' qui sotto. [Predefinito: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Quantità massima di guarigione" />
 		<string id="HOKBOMS_WvB9h" text="Cura base alla 'soglia dell'abilità di medicina', prima dei moltiplicatori. I moltiplicatori eroe/PNG, l'atterramento di un eroe (x2) e un'uccisione (x2) si applicano sopra e possono superare questo valore. [Predefinito: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Mostra notifica sullo schermo eroe contro eroe" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(Soglia abilità medicina / Abilità medicina attuale dell'eroe) / Divisore percentuale esperienza = Percentuale per guadagnare esperienza per l'abilità medicina dell'eroe. [Default: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Esperienza massima per ora (%)" />
 		<string id="HOKBOMS_Mxph2" text="Limita l'esperienza di medicina guadagnata per ora a questa percentuale di un livello di abilità. Impedisce agli eroi con abilità molto bassa di guadagnare più livelli all'ora. [Default: 10]" />
-		<string id="HOKBOMS_q6hG1" text="Impostazioni di debug" />
-		<string id="HOKBOMS_rZdVS" text="Mostra informazioni sulla guarigione" />
-		<string id="HOKBOMS_O9bNV" text="Mostra quale eroe specifico uccide un nemico e quanta salute cura dopo l'uccisione.\nMostra anche un numero decimale calcolato che viene arrotondato per determinare la quantità effettiva di guarigione in un numero intero.\nFormula: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Default: Disabilitato]" />
-		<string id="HOKBOMS_h6J6P" text="Mostra informazioni sull'esperienza medica" />
-		<string id="HOKBOMS_1aRZ3" text="Mostra informazioni dettagliate su tutti gli eroi nel registro, che ottengono esperienza nelle abilità mediche ogni ora. [Default: Disabilitato]" />
 		<string id="HOKBOMS_AYLgG" text="Guarigione minima di 1 salute" />
 		<string id="HOKBOMS_2fbFj" text="Guarigione minima di 1 salute anche se l'eroe ha un'abilità di medicina troppo bassa. [Predefinito: Abilitato]" />
 		<string id="HOKBOMS_5MPXR" text="Moltiplicatore di guarigione dell'eroe principale" />
 		<string id="HOKBOMS_q46Oj" text="La guarigione dell'eroe principale verrà moltiplicata per questo numero. Moltiplica il numero mobile calcolato finché non è ancora arrotondato, quindi quando l'abilità di medicina è bassa, l'aumento della guarigione non sarà sostanziale. Sostituisce il cursore [Quantità massima di guarigione] sopra. [Default: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Moltiplicatore di guarigione degli eroi PNG" />
 		<string id="HOKBOMS_hoh62" text="La guarigione degli eroi NPC verrà moltiplicata per questo numero. Moltiplica il numero mobile calcolato finché non è ancora arrotondato, quindi quando l'abilità di medicina è bassa, l'aumento della guarigione non sarà sostanziale. Sostituisce il cursore [Quantità massima di guarigione] sopra. [Default: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="Impostazioni tecniche" />
+		<string id="HOKBOMS_Lg4mWb9" text="Registrazione per il debug" />
+		<string id="HOKBOMS_h8ZpK3v" text="Scrive i dettagli di cura ed esperienza in Medicina nel file di log nella cartella logs della mod (solo in inglese). [Default: Disabilitato]" />
 	</strings>
 </base>

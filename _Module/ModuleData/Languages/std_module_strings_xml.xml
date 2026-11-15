@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} knocked down {AFFECTED_AGENT}. Recovered {HEAL_AMOUNT} HP." />
-		<string id="HOKBOMS_1ccm4" text="{HERO} knocked down {AFFECTED_AGENT}. + {HEAL_AMOUNT} HP.\nMedicine skill: {MED_SKILL}. Float: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} got Medicine skill experience: {MED_EXP} ({EXP_PERC} %)\nExperience needed in total: {MED_EXP_NEED}\nMedicine skill: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="Healing On Kill Based On Medicine Skill" />
 		<string id="HOKBOMS_mfxHR" text="Main modification settings" />
 		<string id="HOKBOMS_qwsYu" text="Healing on enemy killed" />
-		<string id="HOKBOMS_YikUB" text="Enable/Disable this modification.\nKnocking down a hero heals x2; killing (not just knocking out) heals a further x2. [Default: Enabled]" />
+		<string id="HOKBOMS_YikUB" text="Enable/Disable this modification.{newline}Knocking down a hero heals x2; killing (not just knocking out) heals a further x2. [Default: Enabled]" />
 		<string id="HOKBOMS_UkXap" text="Medicine skill threshold" />
-		<string id="HOKBOMS_d0Tuf" text="Maximum medicine skill when healing stops increasing.\nAt this skill level hero will be healed by 'Maximum healing amount' setting below. [Default: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="Maximum medicine skill when healing stops increasing.{newline}At this skill level hero will be healed by 'Maximum healing amount' setting below. [Default: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maximum healing amount" />
 		<string id="HOKBOMS_WvB9h" text="Base healing amount at 'Medicine skill threshold', before multipliers. Hero/NPC multipliers, knocking down a hero (x2) and an outright kill (x2) are applied on top and can exceed this. [Default: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Show hero vs hero on-screen notification" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(Medicine skill threshold / Current hero's medicine skill) / Experience percentage divisor = Percentage to earn experience for hero's medicine skill. [Default: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Maximum experience per hour (%)" />
 		<string id="HOKBOMS_Mxph2" text="Caps medicine experience earned per hour to this percentage of one skill level. Stops very low-skill heroes gaining several levels per hour. [Default: 10]" />
-		<string id="HOKBOMS_q6hG1" text="Debug settings" />
-		<string id="HOKBOMS_rZdVS" text="Show healing information" />
-		<string id="HOKBOMS_O9bNV" text="Shows which specific hero kills an enemy and how much health he heals after kill.\nAlso shows calculated floating number which is rounded to determine actual healing amount in integer number.\nFormula: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Default: Disabled]" />
-		<string id="HOKBOMS_h6J6P" text="Show medicine experience information" />
-		<string id="HOKBOMS_1aRZ3" text="Shows detailed information of all heroes in the log, who gets medicine skill experience every hour. [Default: Disabled]" />
 		<string id="HOKBOMS_AYLgG" text="Minimum healing of 1 health" />
 		<string id="HOKBOMS_2fbFj" text="Minimum healing of 1 health even if hero has too low medicine skill. [Default: Enabled]" />
 		<string id="HOKBOMS_5MPXR" text="Main heroe's healing multiplier" />
 		<string id="HOKBOMS_q46Oj" text="Main heroe's healing will be multiplied by this number. It multiplies calculated floating number while it is not rounded yet so when medicine skill is low the increase in healing will be not substantial. Overrides [Maximum healing amount] slider above. [Default: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC heroes's healing multiplier" />
 		<string id="HOKBOMS_hoh62" text="NPC heroes's healing will be multiplied by this number. It multiplies calculated floating number while it is not rounded yet so when medicine skill is low the increase in healing will be not substantial. Overrides [Maximum healing amount] slider above. [Default: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />	<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />	<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />	<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />	<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />	<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />	<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />	<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />	<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />	<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="Technical settings" />
+		<string id="HOKBOMS_Lg4mWb9" text="Logging for debugging" />
+		<string id="HOKBOMS_h8ZpK3v" text="Writes healing and medicine experience details to the log file in the mod's logs folder (English only). [Default: Disabled]" />
 	</strings>
 </base>

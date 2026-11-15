@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModConfiguration>
+    <MainModificationSettings>
+        <EnableHealingOnEnemyKill>true</EnableHealingOnEnemyKill>
+        <EnableMinimumHealingOfOneHealth>true</EnableMinimumHealingOfOneHealth>
+        <MaxMedSkillThreshold>300</MaxMedSkillThreshold>
+        <MaxHpToHeal>10</MaxHpToHeal>
+        <ShowWhenHeroKillsAnotherHero>true</ShowWhenHeroKillsAnotherHero>
+        <MainHeroHealingMultiplier>1</MainHeroHealingMultiplier>
+        <NpcHeroesHealingMultiplier>2</NpcHeroesHealingMultiplier>
+    </MainModificationSettings>
+    <MedicineSkillProgressionAdjustments>
+        <AllHeroesReceiveMedicineExpWhenWounded>true</AllHeroesReceiveMedicineExpWhenWounded>
+        <UseLearningRateModifier>false</UseLearningRateModifier>
+        <ExpPercentageDivisor>200</ExpPercentageDivisor>
+        <MaxExpPercentPerHour>10</MaxExpPercentPerHour>
+    </MedicineSkillProgressionAdjustments>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

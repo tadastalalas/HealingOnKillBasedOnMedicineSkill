@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} powalił {AFFECTED_AGENT}. Odzyskał {HEAL_AMOUNT} HP." />
-		<string id="HOKBOMS_1ccm4" text="{HERO} powalił {AFFECTED_AGENT}. + {HEAL_AMOUNT} HP.\nUmiejętność medycyny: {MED_SKILL}. Liczba zmiennoprzecinkowa: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} zdobył doświadczenie w umiejętnościach medycznych: {MED_EXP} ({EXP_PERC} %)\nŁączna wymagana ilość doświadczenia: {MED_EXP_NEED}\nUmiejętności medyczne: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="Leczenie po zabiciu w oparciu o umiejętność medycyny" />
 		<string id="HOKBOMS_mfxHR" text="Główne ustawienia modyfikacji" />
 		<string id="HOKBOMS_qwsYu" text="Leczenie zabitego wroga" />
-		<string id="HOKBOMS_YikUB" text="Włącz/wyłącz tę modyfikację.\nPowalenie bohatera leczy x2; zabicie (nie tylko ogłuszenie) leczy dodatkowo x2. [Domyślnie: Włączone]" />
+		<string id="HOKBOMS_YikUB" text="Włącz/wyłącz tę modyfikację.{newline}Powalenie bohatera leczy x2; zabicie (nie tylko ogłuszenie) leczy dodatkowo x2. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_UkXap" text="Próg umiejętności medycznych" />
-		<string id="HOKBOMS_d0Tuf" text="Maksymalna umiejętność leczenia, gdy leczenie przestaje wzrastać.\nNa tym poziomie umiejętności bohater będzie leczony zgodnie z ustawieniem „Maksymalna ilość leczenia” poniżej. [Domyślnie: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="Maksymalna umiejętność leczenia, gdy leczenie przestaje wzrastać.{newline}Na tym poziomie umiejętności bohater będzie leczony zgodnie z ustawieniem „Maksymalna ilość leczenia” poniżej. [Domyślnie: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maksymalna ilość leczenia" />
 		<string id="HOKBOMS_WvB9h" text="Bazowa ilość leczenia przy 'Progu umiejętności medycyny', przed mnożnikami. Mnożniki bohatera/NPC, powalenie bohatera (x2) i zabicie (x2) są nakładane na to i mogą przekroczyć tę wartość. [Domyślnie: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Pokaż powiadomienie na ekranie o walce bohatera z bohaterem" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(Próg umiejętności medycznych / Umiejętność medyczna obecnego bohatera) / Dzielnik procentowy doświadczenia = Procent zdobywanego doświadczenia dla umiejętności medycznej bohatera. [Domyślna wartość: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Maksymalne doświadczenie na godzinę (%)" />
 		<string id="HOKBOMS_Mxph2" text="Ogranicza doświadczenie medycyny zdobywane na godzinę do tego procentu jednego poziomu umiejętności. Zapobiega zdobywaniu kilku poziomów na godzinę przez bohaterów o bardzo niskiej umiejętności. [Domyślnie: 10]" />
-		<string id="HOKBOMS_q6hG1" text="Ustawienia debugowania" />
-		<string id="HOKBOMS_rZdVS" text="Pokaż informacje o leczeniu" />
-		<string id="HOKBOMS_O9bNV" text="Pokazuje, który konkretny bohater zabija wroga i ile zdrowia odzyskuje po zabiciu.\nPokazuje również obliczoną liczbę zmiennoprzecinkową, która jest zaokrąglana w celu określenia faktycznej ilości leczenia w liczbie całkowitej.\nWzór: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Domyślnie: Wyłączone]" />
-		<string id="HOKBOMS_h6J6P" text="Pokaż informacje o doświadczeniu medycznym" />
-		<string id="HOKBOMS_1aRZ3" text="Pokazuje szczegółowe informacje o wszystkich bohaterach w dzienniku, którzy otrzymują doświadczenie umiejętności medycznych co godzinę. [Domyślnie: Wyłączone]" />
 		<string id="HOKBOMS_AYLgG" text="Minimalne leczenie 1 pkt. zdrowia" />
 		<string id="HOKBOMS_2fbFj" text="Minimalne leczenie wynoszące 1 punkt zdrowia, nawet jeśli bohater ma zbyt niską umiejętność medycyny. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_5MPXR" text="Mnożnik leczenia głównego bohatera" />
 		<string id="HOKBOMS_q46Oj" text="Leczenie głównego bohatera zostanie pomnożone przez tę liczbę. Mnoży ona obliczoną liczbę zmiennoprzecinkową, gdy nie jest jeszcze zaokrąglona, ​​więc gdy umiejętność medycyny jest niska, wzrost leczenia nie będzie znaczący. Nadpisuje suwak [Maksymalna ilość leczenia] powyżej. [Domyślnie: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Mnożnik leczenia bohaterów NPC" />
 		<string id="HOKBOMS_hoh62" text="Leczenie bohaterów NPC zostanie pomnożone przez tę liczbę. Mnoży ona obliczoną liczbę zmiennoprzecinkową, gdy nie jest jeszcze zaokrąglona, ​​więc gdy umiejętność medycyny jest niska, wzrost leczenia nie będzie znaczący. Nadpisuje suwak [Maksymalna ilość leczenia] powyżej. [Domyślnie: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="Ustawienia techniczne" />
+		<string id="HOKBOMS_Lg4mWb9" text="Rejestrowanie do debugowania" />
+		<string id="HOKBOMS_h8ZpK3v" text="Zapisuje szczegóły leczenia i doświadczenia Medycyny w pliku dziennika w folderze logs moda (tylko po angielsku). [Domyślnie: Wyłączone]" />
 	</strings>
 </base>
