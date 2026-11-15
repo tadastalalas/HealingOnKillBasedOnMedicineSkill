@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} が {AFFECTED_AGENT} を倒しました。HP を {HEAL_AMOUNT} 回復しました。" />
-		<string id="HOKBOMS_1ccm4" text="{HERO} が {AFFECTED_AGENT} を倒しました。+ {HEAL_AMOUNT} HP。\n医療スキル: {MED_SKILL}。フロート: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} は医療スキル経験値を獲得しました: {MED_EXP} ({EXP_PERC} %)\n必要な合計経験値: {MED_EXP_NEED}\n医療スキル: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="医療スキルに基づいたキル時の回復" />
 		<string id="HOKBOMS_mfxHR" text="主な変更設定" />
 		<string id="HOKBOMS_qwsYu" text="敵を倒すと回復" />
-		<string id="HOKBOMS_YikUB" text="この変更を有効/無効にします。\nヒーローを倒すと回復 x2、殺害（気絶ではなく）するとさらに x2。[デフォルト: 有効]" />
+		<string id="HOKBOMS_YikUB" text="この変更を有効/無効にします。{newline}ヒーローを倒すと回復 x2、殺害（気絶ではなく）するとさらに x2。[デフォルト: 有効]" />
 		<string id="HOKBOMS_UkXap" text="医療スキルの閾値" />
-		<string id="HOKBOMS_d0Tuf" text="治癒が止まったときの最大の医療スキル。\nこのスキルレベルでは、ヒーローは下記の「最大治癒量」設定に従って治癒します。[デフォルト: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="治癒が止まったときの最大の医療スキル。{newline}このスキルレベルでは、ヒーローは下記の「最大治癒量」設定に従って治癒します。[デフォルト: 300]" />
 		<string id="HOKBOMS_ccEcT" text="最大回復量" />
 		<string id="HOKBOMS_WvB9h" text="「医療スキルしきい値」到達時の基本回復量（倍率適用前）。ヒーロー/NPC 倍率、ヒーロー撃破（x2）、殺害（x2）はこの上に適用され、この値を超えることがあります。[デフォルト: 10]" />
 		<string id="HOKBOMS_9d2gl" text="ヒーロー対ヒーローの通知を画面に表示する" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(医療スキル閾値 / 現在のヒーローの医療スキル) / 経験値パーセンテージ除数 = ヒーローの医療スキルで獲得する経験値パーセンテージ。[デフォルト: 200]" />
 		<string id="HOKBOMS_Mxph1" text="1時間あたりの最大経験値 (%)" />
 		<string id="HOKBOMS_Mxph2" text="1時間に得られる医療経験値をスキル1レベル分のこの割合に制限します。医療スキルが非常に低いヒーローが1時間に複数レベル上がるのを防ぎます。[デフォルト: 10]" />
-		<string id="HOKBOMS_q6hG1" text="デバッグ設定" />
-		<string id="HOKBOMS_rZdVS" text="治癒情報を表示" />
-		<string id="HOKBOMS_O9bNV" text="どのヒーローが敵を倒したか、また倒した後にどれだけ体力が回復するかを表示します。\nまた、実際の回復量を整数で決定するために四捨五入された計算された浮動小数点数も表示します。\n式: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal)。[デフォルト: 無効]" />
-		<string id="HOKBOMS_h6J6P" text="医療経験情報を表示" />
-		<string id="HOKBOMS_1aRZ3" text="ログに、1 時間ごとに医療スキル経験値を獲得するすべてのヒーローの詳細情報を表示します。[デフォルト: 無効]" />
 		<string id="HOKBOMS_AYLgG" text="最低1の体力回復" />
 		<string id="HOKBOMS_2fbFj" text="ヒーローの医療スキルが低すぎる場合でも、最低限 1 の体力を回復します。[デフォルト: 有効]" />
 		<string id="HOKBOMS_5MPXR" text="主人公の回復力倍率" />
 		<string id="HOKBOMS_q46Oj" text="メインヒーローの回復量はこの数値で乗算されます。計算された浮動小数点数を乗算しますが、まだ四捨五入されていないため、医療スキルが低い場合は回復量の増加は大きくありません。上記の[最大回復量]スライダーを上書きします。[デフォルト: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPCヒーローの回復力乗数" />
 		<string id="HOKBOMS_hoh62" text="NPC ヒーローの回復量はこの数値で乗算されます。計算された浮動小数点数を乗算しますが、まだ四捨五入されていないため、医療スキルが低い場合は回復量の増加は大きくありません。上記の [最大回復量] スライダーを上書きします。[デフォルト: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="技術設定" />
+		<string id="HOKBOMS_Lg4mWb9" text="デバッグ用ログ" />
+		<string id="HOKBOMS_h8ZpK3v" text="回復と医療経験値の詳細をMODのlogsフォルダ内のログファイルに書き込みます（英語のみ）。[デフォルト: 無効]" />
 	</strings>
 </base>

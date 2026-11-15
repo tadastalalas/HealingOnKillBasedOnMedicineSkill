@@ -1,0 +1,8 @@
+HOKBOMS v1.5.7.0 :
+
+- Updated for game version 1.5.7. Game versions 1.5.7, 1.4.8 and 1.4.7 are in the same download.
+- MCM is no longer a hard requirement. If MCM is not installed, use the ModConfiguration.xml file in the mod folder to configure the mod.
+- StoryMode is no longer a required module.
+- Removed the "Debug settings" group ("Show healing information", "Show medicine experience information").
+	New setting "Logging for debugging" (Technical settings, default off) writes the same healing and medicine experience details to Modules\HealingOnKillBasedOnMedicineSkill\logs instead of the screen.
+- Fixed setting hints showing "\n" instead of a line break.

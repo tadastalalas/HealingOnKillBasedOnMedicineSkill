@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO}가 {AFFECTED_AGENT}를 쓰러뜨렸습니다. {HEAL_AMOUNT}의 체력을 회복했습니다." />
-		<string id="HOKBOMS_1ccm4" text="{HERO}가 {AFFECTED_AGENT}를 죽였습니다. + {HEAL_AMOUNT} HP.\n의학 기술: {MED_SKILL}. 플로트: {CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO}가 의학 기술 경험치를 획득했습니다: {MED_EXP} ({EXP_PERC} %)\n총 필요 경험치: {MED_EXP_NEED}\n의학 기술: {MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="의학 기술에 따른 킬 시 치유" />
 		<string id="HOKBOMS_mfxHR" text="주요 수정 설정" />
 		<string id="HOKBOMS_qwsYu" text="적을 죽였을 때 치유" />
-		<string id="HOKBOMS_YikUB" text="이 수정을 활성화/비활성화합니다.\n영웅을 쓰러뜨리면 x2 회복, 처치(기절이 아닌)하면 추가로 x2 회복합니다. [기본값: 활성화]" />
+		<string id="HOKBOMS_YikUB" text="이 수정을 활성화/비활성화합니다.{newline}영웅을 쓰러뜨리면 x2 회복, 처치(기절이 아닌)하면 추가로 x2 회복합니다. [기본값: 활성화]" />
 		<string id="HOKBOMS_UkXap" text="의학 기술 임계값" />
-		<string id="HOKBOMS_d0Tuf" text="치유량이 증가하지 않을 때 최대 의학 기술.\n이 기술 수준에서 영웅은 아래의 '최대 치유량' 설정에 따라 치유됩니다. [기본값: 300]" />
+		<string id="HOKBOMS_d0Tuf" text="치유량이 증가하지 않을 때 최대 의학 기술.{newline}이 기술 수준에서 영웅은 아래의 '최대 치유량' 설정에 따라 치유됩니다. [기본값: 300]" />
 		<string id="HOKBOMS_ccEcT" text="최대 치유량" />
 		<string id="HOKBOMS_WvB9h" text="'의학 기술 한계' 도달 시 기본 회복량(배율 적용 전). 영웅/NPC 배율, 영웅 쓰러뜨리기(x2), 처치(x2)가 그 위에 적용되어 이 값을 초과할 수 있습니다. [기본값: 10]" />
 		<string id="HOKBOMS_9d2gl" text="영웅 대 영웅 화면 알림 표시" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="(의학 기술 임계값 / 현재 영웅의 의학 기술) / 경험치 백분율 나누기 = 영웅의 의학 기술에 대한 경험치 획득 백분율. [기본값: 200]" />
 		<string id="HOKBOMS_Mxph1" text="시간당 최대 경험치 (%)" />
 		<string id="HOKBOMS_Mxph2" text="시간당 획득하는 의학 경험치를 기술 1레벨의 이 비율로 제한합니다. 의학 기술이 매우 낮은 영웅이 시간당 여러 레벨을 올리는 것을 방지합니다. [기본값: 10]" />
-		<string id="HOKBOMS_q6hG1" text="디버그 설정" />
-		<string id="HOKBOMS_rZdVS" text="치유 정보 표시" />
-		<string id="HOKBOMS_O9bNV" text="어떤 특정 영웅이 적을 죽였는지와 죽인 후 얼마나 많은 체력을 회복했는지 보여줍니다.\n또한 정수로 된 실제 치유량을 결정하기 위해 반올림된 계산된 부동 소수점 수를 보여줍니다.\n수식: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [기본값: 비활성화]" />
-		<string id="HOKBOMS_h6J6P" text="의학 경험 정보 보기" />
-		<string id="HOKBOMS_1aRZ3" text="매 시간 의학 기술 경험치를 얻는 모든 영웅의 자세한 정보를 로그에 표시합니다. [기본값: 비활성화]" />
 		<string id="HOKBOMS_AYLgG" text="최소 1 체력 회복" />
 		<string id="HOKBOMS_2fbFj" text="영웅의 의학 기술이 너무 낮더라도 최소 1의 체력을 회복합니다. [기본값: 활성화]" />
 		<string id="HOKBOMS_5MPXR" text="주인공의 치유 배수" />
 		<string id="HOKBOMS_q46Oj" text="주인공의 치유량은 이 숫자만큼 곱해집니다. 계산된 부동 소수점 수를 곱하지만 아직 반올림하지 않았기 때문에 의학 기술이 낮을 때 치유량 증가는 크지 않습니다. 위의 [최대 치유량] 슬라이더를 무시합니다. [기본값: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC 영웅의 치유 배수" />
 		<string id="HOKBOMS_hoh62" text="NPC 영웅의 치유량은 이 숫자만큼 곱해집니다. 계산된 부동 소수점 수를 곱하지만 아직 반올림하지 않았기 때문에 의학 기술이 낮을 때 치유량 증가는 크지 않습니다. 위의 [최대 치유량] 슬라이더를 무시합니다. [기본값: 2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="기술 설정" />
+		<string id="HOKBOMS_Lg4mWb9" text="디버깅을 위한 로깅" />
+		<string id="HOKBOMS_h8ZpK3v" text="치유 및 의술 경험치 세부 정보를 모드 logs 폴더의 로그 파일에 기록합니다(영어 전용). [기본값: 비활성화]" />
 	</strings>
 </base>

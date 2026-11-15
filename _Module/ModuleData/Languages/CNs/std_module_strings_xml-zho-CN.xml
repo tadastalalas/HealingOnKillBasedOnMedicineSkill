@@ -5,14 +5,12 @@
 	</tags>
 	<strings>
 		<string id="HOKBOMS_93u1X" text="{HERO} 击倒了 {AFFECTED_AGENT}。恢复了 {HEAL_AMOUNT} 点生命值。" />
-		<string id="HOKBOMS_1ccm4" text="{HERO} 击倒了 {AFFECTED_AGENT}。+ {HEAL_AMOUNT} HP。\n医疗技能：{MED_SKILL}。浮动：{CALC_HEAL}" />
-		<string id="HOKBOMS_Sa1Xq" text="{HERO} 获得医药技能经验：{MED_EXP} ({EXP_PERC} %)\n总共需要经验：{MED_EXP_NEED}\n医药技能：{MED_SKILL}" />
 		<string id="HOKBOMS_WxWoy" text="根据医疗技能杀敌后治疗" />
 		<string id="HOKBOMS_mfxHR" text="主要修改设置" />
 		<string id="HOKBOMS_qwsYu" text="治疗被杀死的敌人" />
-		<string id="HOKBOMS_YikUB" text="启用/禁用此修改。\n击倒英雄治疗 x2；击杀（而非仅击晕）再额外 x2。[默认：启用]" />
+		<string id="HOKBOMS_YikUB" text="启用/禁用此修改。{newline}击倒英雄治疗 x2；击杀（而非仅击晕）再额外 x2。[默认：启用]" />
 		<string id="HOKBOMS_UkXap" text="医疗技能门槛" />
-		<string id="HOKBOMS_d0Tuf" text="治疗停止增加时的最大医疗技能。\n在此技能等级下，英雄将通过下面的“最大治疗量”设置进行治疗。[默认值：300]" />
+		<string id="HOKBOMS_d0Tuf" text="治疗停止增加时的最大医疗技能。{newline}在此技能等级下，英雄将通过下面的“最大治疗量”设置进行治疗。[默认值：300]" />
 		<string id="HOKBOMS_ccEcT" text="最大治疗量" />
 		<string id="HOKBOMS_WvB9h" text="达到“医疗技能阈值”时的基础治疗量（乘数之前）。英雄/NPC 乘数、击倒英雄（x2）和击杀（x2）在此基础上叠加，可能超过此值。[默认值：10]" />
 		<string id="HOKBOMS_9d2gl" text="在屏幕上显示英雄对决英雄的通知" />
@@ -26,25 +24,14 @@
 		<string id="HOKBOMS_QJk86" text="（医术门槛 / 当前英雄医术）/ 经验百分比除数 = 英雄医术获得经验的百分比。[默认值：200]" />
 		<string id="HOKBOMS_Mxph1" text="每小时最大经验（%）" />
 		<string id="HOKBOMS_Mxph2" text="将每小时获得的医术经验限制为一个技能等级的此百分比。防止医术极低的英雄每小时提升多个等级。[默认值：10]" />
-		<string id="HOKBOMS_q6hG1" text="调试设置" />
-		<string id="HOKBOMS_rZdVS" text="显示治疗信息" />
-		<string id="HOKBOMS_O9bNV" text="显示哪个特定英雄杀死了敌人以及杀死后恢复了多少生命值。\n还显示计算出的浮点数，该浮点数四舍五入以确定整数的实际治疗量。\n公式：currentMedSkill /（maxMedSkillThreshold / maxHPToHeal）。[默认：禁用]" />
-		<string id="HOKBOMS_h6J6P" text="显示用药经验信息" />
-		<string id="HOKBOMS_1aRZ3" text="显示日志中所有英雄的详细信息，每个小时获得一次医疗技能经验。[默认：禁用]" />
 		<string id="HOKBOMS_AYLgG" text="至少恢复 1 点生命值" />
 		<string id="HOKBOMS_2fbFj" text="即使英雄的医疗技能太低，也能至少治愈 1 点生命值。[默认：启用]" />
 		<string id="HOKBOMS_5MPXR" text="主角治疗倍数" />
 		<string id="HOKBOMS_q46Oj" text="主角的治疗量将乘以该数字。它乘以计算出的浮点数，但尚未四舍五入，因此当医疗技能较低时，治疗量增加将不大。覆盖上面的[最大治疗量]滑块。[默认值：1]" />	
 		<string id="HOKBOMS_2DtDS" text="NPC英雄的治疗倍数" />	
 		<string id="HOKBOMS_hoh62" text="NPC 英雄的治疗量将乘以该数字。它乘以计算出的浮点数，但尚未四舍五入，因此当医疗技能较低时，治疗量增加将不大。覆盖上面的 [最大治疗量] 滑块。[默认值：2]" />
-		<string id="HOKBOMS_TvJuP" text="" />		<!-- {=HOKBOMS_TvJuP} -->
-		<string id="HOKBOMS_5ReZh" text="" />		<!-- {=HOKBOMS_5ReZh} -->
-		<string id="HOKBOMS_4XArl" text="" />		<!-- {=HOKBOMS_4XArl} -->
-		<string id="HOKBOMS_xTwCq" text="" />		<!-- {=HOKBOMS_xTwCq} -->
-		<string id="HOKBOMS_OaIs1" text="" />		<!-- {=HOKBOMS_OaIs1} -->
-		<string id="HOKBOMS_xhfdH" text="" />		<!-- {=HOKBOMS_xhfdH} -->
-		<string id="HOKBOMS_rZPFr" text="" />		<!-- {=HOKBOMS_rZPFr} -->
-		<string id="HOKBOMS_eM5Cd" text="" />		<!-- {=HOKBOMS_eM5Cd} -->
-		<string id="HOKBOMS_BnvfI" text="" />		<!-- {=HOKBOMS_BnvfI} -->
+		<string id="HOKBOMS_Tq7cR2x" text="技术设定" />
+		<string id="HOKBOMS_Lg4mWb9" text="除错日志" />
+		<string id="HOKBOMS_h8ZpK3v" text="将治疗和医疗经验的详细信息写入模组 logs 文件夹中的日志文件（仅限英文）。[默认：禁用]" />
 	</strings>
 </base>
