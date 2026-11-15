@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="根据医疗技能杀敌后治疗" />
 		<string id="HOKBOMS_mfxHR" text="主要修改设置" />
 		<string id="HOKBOMS_qwsYu" text="治疗被杀死的敌人" />
-		<string id="HOKBOMS_YikUB" text="启用/禁用此修改。[默认：启用]" />
+		<string id="HOKBOMS_YikUB" text="启用/禁用此修改。\n击倒英雄治疗 x2；击杀（而非仅击晕）再额外 x2。[默认：启用]" />
 		<string id="HOKBOMS_UkXap" text="医疗技能门槛" />
 		<string id="HOKBOMS_d0Tuf" text="治疗停止增加时的最大医疗技能。\n在此技能等级下，英雄将通过下面的“最大治疗量”设置进行治疗。[默认值：300]" />
 		<string id="HOKBOMS_ccEcT" text="最大治疗量" />
-		<string id="HOKBOMS_WvB9h" text="当英雄的医疗技能达到“医疗技能阈值”时，​​英雄在杀死敌人后可以恢复的最大生命值。[默认值：10]" />
+		<string id="HOKBOMS_WvB9h" text="达到“医疗技能阈值”时的基础治疗量（乘数之前）。英雄/NPC 乘数、击倒英雄（x2）和击杀（x2）在此基础上叠加，可能超过此值。[默认值：10]" />
 		<string id="HOKBOMS_9d2gl" text="在屏幕上显示英雄对决英雄的通知" />
 		<string id="HOKBOMS_DnQYP" text="当任何英雄击倒另一个英雄时显示屏幕通知。[默认：启用]" />
 		<string id="HOKBOMS_RTLLF" text="医疗技能进度调整" />
 		<string id="HOKBOMS_Lc0vb" text="治疗时获得医学经验" />
 		<string id="HOKBOMS_3gKf6" text="游戏中所有存活的英雄在战斗后治疗伤口时，都会获得医疗技能经验。[默认：启用]" />
 		<string id="HOKBOMS_jqX8e" text="使用学习率修改器" />
-		<string id="HOKBOMS_bZ2sg" text="计算出的经验将按照游戏的意图通过学习率修正器。如果禁用，英雄将获得原始计算出的经验（就像学习率为 x1 一样）。[默认：禁用]" />
+		<string id="HOKBOMS_bZ2sg" text="计算出的经验会经过英雄的学习率（专注/属性），并像原版一样同时给予角色等级经验。禁用时将跳过学习率和角色等级经验；全局经验倍率仍然生效。[默认：禁用]" />
 		<string id="HOKBOMS_73qfZ" text="经验百分比除数" />
 		<string id="HOKBOMS_QJk86" text="（医术门槛 / 当前英雄医术）/ 经验百分比除数 = 英雄医术获得经验的百分比。[默认值：200]" />
+		<string id="HOKBOMS_Mxph1" text="每小时最大经验（%）" />
+		<string id="HOKBOMS_Mxph2" text="将每小时获得的医术经验限制为一个技能等级的此百分比。防止医术极低的英雄每小时提升多个等级。[默认值：10]" />
 		<string id="HOKBOMS_q6hG1" text="调试设置" />
 		<string id="HOKBOMS_rZdVS" text="显示治疗信息" />
 		<string id="HOKBOMS_O9bNV" text="显示哪个特定英雄杀死了敌人以及杀死后恢复了多少生命值。\n还显示计算出的浮点数，该浮点数四舍五入以确定整数的实际治疗量。\n公式：currentMedSkill /（maxMedSkillThreshold / maxHPToHeal）。[默认：禁用]" />

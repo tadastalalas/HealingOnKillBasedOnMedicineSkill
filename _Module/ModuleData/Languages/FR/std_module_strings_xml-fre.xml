@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="Guérison après élimination basée sur la compétence en médecine" />
 		<string id="HOKBOMS_mfxHR" text="Principaux paramètres de modification" />
 		<string id="HOKBOMS_qwsYu" text="Soins sur l'ennemi tué" />
-		<string id="HOKBOMS_YikUB" text="Activer/désactiver cette modification. [Par défaut : Activé]" />
+		<string id="HOKBOMS_YikUB" text="Activer/désactiver cette modification.\nMettre un héros à terre soigne x2 ; le tuer (et non seulement l'assommer) soigne encore x2. [Par défaut : Activé]" />
 		<string id="HOKBOMS_UkXap" text="Seuil de compétence en médecine" />
 		<string id="HOKBOMS_d0Tuf" text="La compétence médicale maximale lorsque la guérison cesse d'augmenter.\nÀ ce niveau de compétence, le héros sera soigné par le paramètre « Quantité maximale de soins » ci-dessous. [Par défaut : 300]" />
 		<string id="HOKBOMS_ccEcT" text="Quantité maximale de guérison" />
-		<string id="HOKBOMS_WvB9h" text="Quantité maximale de points de vie qu'un héros peut soigner lorsqu'il tue un ennemi lorsque sa compétence en médecine atteint le « Seuil de compétence en médecine ». [Par défaut : 10]" />
+		<string id="HOKBOMS_WvB9h" text="Soin de base au « Seuil de compétence en médecine », avant multiplicateurs. Les multiplicateurs héros/PNJ, la mise à terre d'un héros (x2) et une mise à mort (x2) s'appliquent par-dessus et peuvent dépasser cette valeur. [Par défaut : 10]" />
 		<string id="HOKBOMS_9d2gl" text="Afficher la notification à l'écran Héros contre Héros" />
 		<string id="HOKBOMS_DnQYP" text="Affiche une notification à l'écran lorsqu'un héros en renverse un autre. [Par défaut : activé]" />
 		<string id="HOKBOMS_RTLLF" text="Ajustements de la progression des compétences en médecine" />
 		<string id="HOKBOMS_Lc0vb" text="Gagnez de l'expérience en médecine en soignant" />
 		<string id="HOKBOMS_3gKf6" text="Chaque héros vivant dans le jeu obtient de l'expérience en médecine lorsqu'il guérit de ses blessures après une bataille. [Par défaut : Activé]" />
 		<string id="HOKBOMS_jqX8e" text="Utiliser le modificateur de taux d'apprentissage" />
-		<string id="HOKBOMS_bZ2sg" text="L'expérience calculée sera soumise au modificateur de taux d'apprentissage comme prévu par le jeu. Si cette option est désactivée, les héros obtiendront une expérience brute calculée telle quelle (comme si le taux d'apprentissage était x1). [Par défaut : désactivé]" />
+		<string id="HOKBOMS_bZ2sg" text="L'expérience calculée passe par le taux d'apprentissage du héros (focus/attributs) et accorde aussi de l'XP de niveau de personnage, comme dans le jeu de base. Si désactivé, le taux d'apprentissage et l'XP de niveau sont ignorés ; les multiplicateurs d'XP globaux s'appliquent toujours. [Par défaut : désactivé]" />
 		<string id="HOKBOMS_73qfZ" text="Diviseur de pourcentage d'expérience" />
 		<string id="HOKBOMS_QJk86" text="(Seuil de compétence en médecine / Compétence actuelle en médecine du héros) / Diviseur de pourcentage d'expérience = Pourcentage pour gagner de l'expérience pour la compétence en médecine du héros. [Par défaut : 200]" />
+				<string id="HOKBOMS_Mxph1" text="Expérience maximale par heure (%)" />
+				<string id="HOKBOMS_Mxph2" text="Limite l'expérience en médecine gagnée par heure à ce pourcentage d'un niveau de compétence. Empêche les héros de très faible compétence de gagner plusieurs niveaux par heure. [Par défaut : 10]" />
 		<string id="HOKBOMS_q6hG1" text="Paramètres de débogage" />
 		<string id="HOKBOMS_rZdVS" text="Afficher les informations de guérison" />
 		<string id="HOKBOMS_O9bNV" text="Affiche le héros spécifique qui tue un ennemi et la quantité de santé qu'il récupère après l'avoir tué.\nAffiche également un nombre flottant calculé qui est arrondi pour déterminer la quantité de soins réelle en nombre entier.\nFormule : currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Par défaut : désactivé]" />

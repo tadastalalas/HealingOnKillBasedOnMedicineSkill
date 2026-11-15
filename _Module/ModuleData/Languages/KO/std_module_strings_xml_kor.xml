@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="의학 기술에 따른 킬 시 치유" />
 		<string id="HOKBOMS_mfxHR" text="주요 수정 설정" />
 		<string id="HOKBOMS_qwsYu" text="적을 죽였을 때 치유" />
-		<string id="HOKBOMS_YikUB" text="이 수정을 활성화/비활성화합니다. [기본값: 활성화]" />
+		<string id="HOKBOMS_YikUB" text="이 수정을 활성화/비활성화합니다.\n영웅을 쓰러뜨리면 x2 회복, 처치(기절이 아닌)하면 추가로 x2 회복합니다. [기본값: 활성화]" />
 		<string id="HOKBOMS_UkXap" text="의학 기술 임계값" />
 		<string id="HOKBOMS_d0Tuf" text="치유량이 증가하지 않을 때 최대 의학 기술.\n이 기술 수준에서 영웅은 아래의 '최대 치유량' 설정에 따라 치유됩니다. [기본값: 300]" />
 		<string id="HOKBOMS_ccEcT" text="최대 치유량" />
-		<string id="HOKBOMS_WvB9h" text="영웅의 의학 기술이 '의학 기술 한계'에 도달했을 때 적을 죽였을 때 영웅이 회복할 수 있는 최대 체력량입니다. [기본값: 10]" />
+		<string id="HOKBOMS_WvB9h" text="'의학 기술 한계' 도달 시 기본 회복량(배율 적용 전). 영웅/NPC 배율, 영웅 쓰러뜨리기(x2), 처치(x2)가 그 위에 적용되어 이 값을 초과할 수 있습니다. [기본값: 10]" />
 		<string id="HOKBOMS_9d2gl" text="영웅 대 영웅 화면 알림 표시" />
 		<string id="HOKBOMS_DnQYP" text="영웅이 다른 영웅을 쓰러뜨릴 때 화면에 알림을 표시합니다. [기본값: 활성화됨]" />
 		<string id="HOKBOMS_RTLLF" text="의학 기술 진행 조정" />
 		<string id="HOKBOMS_Lc0vb" text="치유 시 의학 경험치를 획득하세요." />
 		<string id="HOKBOMS_3gKf6" text="게임에서 살아있는 모든 영웅은 전투 후 영웅이 상처를 치료할 때 의학 기술 경험치를 얻습니다. [기본값: 활성화]" />
 		<string id="HOKBOMS_jqX8e" text="학습률 수정자 사용" />
-		<string id="HOKBOMS_bZ2sg" text="계산된 경험치는 게임에서 의도한 대로 학습률 수정자를 거칩니다. 비활성화하면 영웅은 그대로 원시 계산된 경험치를 얻습니다(학습률이 x1인 것처럼). [기본값: 비활성화]" />
+		<string id="HOKBOMS_bZ2sg" text="계산된 경험치는 영웅의 학습률(집중/속성)을 거치며 바닐라처럼 캐릭터 레벨 경험치도 부여합니다. 비활성화하면 학습률과 캐릭터 레벨 경험치를 건너뛰고 전역 경험치 배율만 적용됩니다. [기본값: 비활성화]" />
 		<string id="HOKBOMS_73qfZ" text="경험 백분율 나누기" />
 		<string id="HOKBOMS_QJk86" text="(의학 기술 임계값 / 현재 영웅의 의학 기술) / 경험치 백분율 나누기 = 영웅의 의학 기술에 대한 경험치 획득 백분율. [기본값: 200]" />
+		<string id="HOKBOMS_Mxph1" text="시간당 최대 경험치 (%)" />
+		<string id="HOKBOMS_Mxph2" text="시간당 획득하는 의학 경험치를 기술 1레벨의 이 비율로 제한합니다. 의학 기술이 매우 낮은 영웅이 시간당 여러 레벨을 올리는 것을 방지합니다. [기본값: 10]" />
 		<string id="HOKBOMS_q6hG1" text="디버그 설정" />
 		<string id="HOKBOMS_rZdVS" text="치유 정보 표시" />
 		<string id="HOKBOMS_O9bNV" text="어떤 특정 영웅이 적을 죽였는지와 죽인 후 얼마나 많은 체력을 회복했는지 보여줍니다.\n또한 정수로 된 실제 치유량을 결정하기 위해 반올림된 계산된 부동 소수점 수를 보여줍니다.\n수식: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [기본값: 비활성화]" />

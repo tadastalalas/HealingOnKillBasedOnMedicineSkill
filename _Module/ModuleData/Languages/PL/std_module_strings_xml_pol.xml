@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="Leczenie po zabiciu w oparciu o umiejętność medycyny" />
 		<string id="HOKBOMS_mfxHR" text="Główne ustawienia modyfikacji" />
 		<string id="HOKBOMS_qwsYu" text="Leczenie zabitego wroga" />
-		<string id="HOKBOMS_YikUB" text="Włącz/wyłącz tę modyfikację. [Domyślnie: Włączone]" />
+		<string id="HOKBOMS_YikUB" text="Włącz/wyłącz tę modyfikację.\nPowalenie bohatera leczy x2; zabicie (nie tylko ogłuszenie) leczy dodatkowo x2. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_UkXap" text="Próg umiejętności medycznych" />
 		<string id="HOKBOMS_d0Tuf" text="Maksymalna umiejętność leczenia, gdy leczenie przestaje wzrastać.\nNa tym poziomie umiejętności bohater będzie leczony zgodnie z ustawieniem „Maksymalna ilość leczenia” poniżej. [Domyślnie: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maksymalna ilość leczenia" />
-		<string id="HOKBOMS_WvB9h" text="Maksymalna ilość zdrowia, jaką bohater może wyleczyć po zabiciu wroga, gdy jego umiejętność medycyny osiągnie 'Próg umiejętności medycyny'. [Domyślnie: 10]" />
+		<string id="HOKBOMS_WvB9h" text="Bazowa ilość leczenia przy 'Progu umiejętności medycyny', przed mnożnikami. Mnożniki bohatera/NPC, powalenie bohatera (x2) i zabicie (x2) są nakładane na to i mogą przekroczyć tę wartość. [Domyślnie: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Pokaż powiadomienie na ekranie o walce bohatera z bohaterem" />
 		<string id="HOKBOMS_DnQYP" text="Pokazuje powiadomienie na ekranie, gdy któryś bohater powali innego bohatera. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_RTLLF" text="Dostosowania postępu umiejętności medycznych" />
 		<string id="HOKBOMS_Lc0vb" text="Zdobywaj doświadczenie w medycynie podczas leczenia" />
 		<string id="HOKBOMS_3gKf6" text="Każdy żywy bohater w grze otrzymuje doświadczenie w umiejętnościach medycznych, gdy bohater leczy rany po bitwie. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_jqX8e" text="Użyj modyfikatora szybkości uczenia się" />
-		<string id="HOKBOMS_bZ2sg" text="Obliczone doświadczenie przejdzie przez modyfikator współczynnika uczenia się zgodnie z zamierzeniami gry. Jeśli wyłączone, bohaterowie otrzymają surowe obliczone doświadczenie takie, jakie jest (jakby współczynnik uczenia się wynosił x1). [Domyślnie: Wyłączone]" />
+		<string id="HOKBOMS_bZ2sg" text="Obliczone doświadczenie przechodzi przez współczynnik uczenia się bohatera (skupienie/atrybuty) i daje też PD poziomu postaci, jak w podstawowej grze. Jeśli wyłączone, współczynnik uczenia się i PD poziomu są pomijane; globalne mnożniki PD nadal działają. [Domyślnie: Wyłączone]" />
 		<string id="HOKBOMS_73qfZ" text="Dzielnik procentowy doświadczenia" />
 		<string id="HOKBOMS_QJk86" text="(Próg umiejętności medycznych / Umiejętność medyczna obecnego bohatera) / Dzielnik procentowy doświadczenia = Procent zdobywanego doświadczenia dla umiejętności medycznej bohatera. [Domyślna wartość: 200]" />
+		<string id="HOKBOMS_Mxph1" text="Maksymalne doświadczenie na godzinę (%)" />
+		<string id="HOKBOMS_Mxph2" text="Ogranicza doświadczenie medycyny zdobywane na godzinę do tego procentu jednego poziomu umiejętności. Zapobiega zdobywaniu kilku poziomów na godzinę przez bohaterów o bardzo niskiej umiejętności. [Domyślnie: 10]" />
 		<string id="HOKBOMS_q6hG1" text="Ustawienia debugowania" />
 		<string id="HOKBOMS_rZdVS" text="Pokaż informacje o leczeniu" />
 		<string id="HOKBOMS_O9bNV" text="Pokazuje, który konkretny bohater zabija wroga i ile zdrowia odzyskuje po zabiciu.\nPokazuje również obliczoną liczbę zmiennoprzecinkową, która jest zaokrąglana w celu określenia faktycznej ilości leczenia w liczbie całkowitej.\nWzór: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Domyślnie: Wyłączone]" />

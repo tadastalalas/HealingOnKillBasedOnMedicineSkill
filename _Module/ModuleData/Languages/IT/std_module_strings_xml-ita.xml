@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="Guarigione all'uccisione basata sull'abilità della medicina" />
 		<string id="HOKBOMS_mfxHR" text="Impostazioni di modifica principali" />
 		<string id="HOKBOMS_qwsYu" text="Guarigione sul nemico ucciso" />
-		<string id="HOKBOMS_YikUB" text="Abilita/disabilita questa modifica. [Predefinito: Abilitato]" />
+		<string id="HOKBOMS_YikUB" text="Abilita/disabilita questa modifica.\nAtterrare un eroe cura x2; ucciderlo (non solo stordirlo) cura ulteriormente x2. [Predefinito: Abilitato]" />
 		<string id="HOKBOMS_UkXap" text="Soglia di abilità in medicina" />
 		<string id="HOKBOMS_d0Tuf" text="Abilità di medicina massima quando la guarigione smette di aumentare.\nA questo livello di abilità l'eroe verrà curato dall'impostazione 'Quantità massima di guarigione' qui sotto. [Predefinito: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Quantità massima di guarigione" />
-		<string id="HOKBOMS_WvB9h" text="Quantità massima di salute che un eroe può essere curato quando uccide un nemico quando la sua abilità di medicina raggiunge la 'soglia dell'abilità di medicina'. [Predefinito: 10]" />
+		<string id="HOKBOMS_WvB9h" text="Cura base alla 'soglia dell'abilità di medicina', prima dei moltiplicatori. I moltiplicatori eroe/PNG, l'atterramento di un eroe (x2) e un'uccisione (x2) si applicano sopra e possono superare questo valore. [Predefinito: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Mostra notifica sullo schermo eroe contro eroe" />
 		<string id="HOKBOMS_DnQYP" text="Mostra una notifica sullo schermo quando un eroe abbatte un altro eroe. [Predefinito: Abilitato]" />
 		<string id="HOKBOMS_RTLLF" text="Modifiche alla progressione delle abilità mediche" />
 		<string id="HOKBOMS_Lc0vb" text="Guadagna esperienza in medicina durante la guarigione" />
 		<string id="HOKBOMS_3gKf6" text="Ogni eroe vivo nel gioco ottiene esperienza nelle abilità di medicina quando l'eroe guarisce dalle ferite dopo la battaglia. [Predefinito: Abilitato]" />
 		<string id="HOKBOMS_jqX8e" text="Utilizzare il modificatore del tasso di apprendimento" />
-		<string id="HOKBOMS_bZ2sg" text="L'esperienza calcolata passerà attraverso il modificatore del tasso di apprendimento come previsto dal gioco. Se disabilitato, gli eroi otterranno l'esperienza calcolata grezza così com'è (come se il tasso di apprendimento fosse x1). [Default: Disabilitato]" />
+		<string id="HOKBOMS_bZ2sg" text="L'esperienza calcolata passa attraverso il tasso di apprendimento dell'eroe (focus/attributi) e concede anche PE di livello personaggio, come nel gioco base. Se disabilitato, tasso di apprendimento e PE di livello vengono saltati; i moltiplicatori PE globali si applicano comunque. [Default: Disabilitato]" />
 		<string id="HOKBOMS_73qfZ" text="Divisore percentuale dell'esperienza" />
 		<string id="HOKBOMS_QJk86" text="(Soglia abilità medicina / Abilità medicina attuale dell'eroe) / Divisore percentuale esperienza = Percentuale per guadagnare esperienza per l'abilità medicina dell'eroe. [Default: 200]" />
+		<string id="HOKBOMS_Mxph1" text="Esperienza massima per ora (%)" />
+		<string id="HOKBOMS_Mxph2" text="Limita l'esperienza di medicina guadagnata per ora a questa percentuale di un livello di abilità. Impedisce agli eroi con abilità molto bassa di guadagnare più livelli all'ora. [Default: 10]" />
 		<string id="HOKBOMS_q6hG1" text="Impostazioni di debug" />
 		<string id="HOKBOMS_rZdVS" text="Mostra informazioni sulla guarigione" />
 		<string id="HOKBOMS_O9bNV" text="Mostra quale eroe specifico uccide un nemico e quanta salute cura dopo l'uccisione.\nMostra anche un numero decimale calcolato che viene arrotondato per determinare la quantità effettiva di guarigione in un numero intero.\nFormula: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Default: Disabilitato]" />

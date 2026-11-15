@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="医療スキルに基づいたキル時の回復" />
 		<string id="HOKBOMS_mfxHR" text="主な変更設定" />
 		<string id="HOKBOMS_qwsYu" text="敵を倒すと回復" />
-		<string id="HOKBOMS_YikUB" text="この変更を有効/無効にします。[デフォルト: 有効]" />
+		<string id="HOKBOMS_YikUB" text="この変更を有効/無効にします。\nヒーローを倒すと回復 x2、殺害（気絶ではなく）するとさらに x2。[デフォルト: 有効]" />
 		<string id="HOKBOMS_UkXap" text="医療スキルの閾値" />
 		<string id="HOKBOMS_d0Tuf" text="治癒が止まったときの最大の医療スキル。\nこのスキルレベルでは、ヒーローは下記の「最大治癒量」設定に従って治癒します。[デフォルト: 300]" />
 		<string id="HOKBOMS_ccEcT" text="最大回復量" />
-		<string id="HOKBOMS_WvB9h" text="ヒーローの医療スキルが「医療スキルしきい値」に達したときに敵を倒したときに回復できる最大体力。[デフォルト: 10]" />
+		<string id="HOKBOMS_WvB9h" text="「医療スキルしきい値」到達時の基本回復量（倍率適用前）。ヒーロー/NPC 倍率、ヒーロー撃破（x2）、殺害（x2）はこの上に適用され、この値を超えることがあります。[デフォルト: 10]" />
 		<string id="HOKBOMS_9d2gl" text="ヒーロー対ヒーローの通知を画面に表示する" />
 		<string id="HOKBOMS_DnQYP" text="いずれかのヒーローが他のヒーローを倒したときに画面上に通知を表示します。[デフォルト: 有効]" />
 		<string id="HOKBOMS_RTLLF" text="医療スキルの進行調整" />
 		<string id="HOKBOMS_Lc0vb" text="治療時に医療経験値を獲得" />
 		<string id="HOKBOMS_3gKf6" text="ゲーム内で生きているすべてのヒーローは、戦闘後にヒーローが傷を癒すときに医療スキル経験値を獲得します。[デフォルト: 有効]" />
 		<string id="HOKBOMS_jqX8e" text="学習率修飾子を使用する" />
-		<string id="HOKBOMS_bZ2sg" text="計算された経験値は、ゲームの意図どおりに学習率の修正値を通過します。無効にすると、ヒーローは計算された生の経験値をそのまま取得します（学習率が x1 の場合）。[デフォルト: 無効]" />
+		<string id="HOKBOMS_bZ2sg" text="計算された経験値はヒーローの学習率（集中/属性）を通過し、バニラ同様にキャラクターレベル経験値も付与します。無効にすると学習率とキャラクターレベル経験値はスキップされ、全体の経験値倍率のみ適用されます。[デフォルト: 無効]" />
 		<string id="HOKBOMS_73qfZ" text="経験パーセンテージ除数" />
 		<string id="HOKBOMS_QJk86" text="(医療スキル閾値 / 現在のヒーローの医療スキル) / 経験値パーセンテージ除数 = ヒーローの医療スキルで獲得する経験値パーセンテージ。[デフォルト: 200]" />
+		<string id="HOKBOMS_Mxph1" text="1時間あたりの最大経験値 (%)" />
+		<string id="HOKBOMS_Mxph2" text="1時間に得られる医療経験値をスキル1レベル分のこの割合に制限します。医療スキルが非常に低いヒーローが1時間に複数レベル上がるのを防ぎます。[デフォルト: 10]" />
 		<string id="HOKBOMS_q6hG1" text="デバッグ設定" />
 		<string id="HOKBOMS_rZdVS" text="治癒情報を表示" />
 		<string id="HOKBOMS_O9bNV" text="どのヒーローが敵を倒したか、また倒した後にどれだけ体力が回復するかを表示します。\nまた、実際の回復量を整数で決定するために四捨五入された計算された浮動小数点数も表示します。\n式: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal)。[デフォルト: 無効]" />

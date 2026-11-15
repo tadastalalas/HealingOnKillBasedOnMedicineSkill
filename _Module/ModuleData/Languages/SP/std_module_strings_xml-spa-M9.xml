@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="Curación al matar según la habilidad de medicina" />
 		<string id="HOKBOMS_mfxHR" text="Configuración de modificación principal" />
 		<string id="HOKBOMS_qwsYu" text="Curación del enemigo asesinado" />
-		<string id="HOKBOMS_YikUB" text="Habilitar o deshabilitar esta modificación. [Predeterminado: Habilitado]" />
+		<string id="HOKBOMS_YikUB" text="Habilitar o deshabilitar esta modificación.\nDerribar a un héroe cura x2; matarlo (no solo dejarlo inconsciente) cura otro x2. [Predeterminado: Habilitado]" />
 		<string id="HOKBOMS_UkXap" text="Umbral de habilidad en medicina" />
 		<string id="HOKBOMS_d0Tuf" text="Habilidad de medicina máxima cuando la curación deja de aumentar.\nEn este nivel de habilidad, el héroe se curará según la configuración 'Cantidad máxima de curación' que se muestra a continuación. [Predeterminado: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Cantidad máxima de curación" />
-		<string id="HOKBOMS_WvB9h" text="Cantidad máxima de salud que un héroe puede recuperar al matar a un enemigo cuando su habilidad de medicina alcanza el 'umbral de habilidad de medicina'. [Predeterminado: 10]" />
+		<string id="HOKBOMS_WvB9h" text="Curación base en el 'umbral de habilidad de medicina', antes de multiplicadores. Los multiplicadores de héroe/PNJ, derribar a un héroe (x2) y matar (x2) se aplican encima y pueden superar este valor. [Predeterminado: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Mostrar notificación de héroe contra héroe en pantalla" />
 		<string id="HOKBOMS_DnQYP" text="Muestra una notificación en pantalla cuando un héroe derrota a otro héroe. [Predeterminado: habilitado]" />
 		<string id="HOKBOMS_RTLLF" text="Ajustes en la progresión de las habilidades de medicina" />
 		<string id="HOKBOMS_Lc0vb" text="Gana experiencia en medicina al curar" />
 		<string id="HOKBOMS_3gKf6" text="Todos los héroes vivos del juego obtienen experiencia en la habilidad de medicina cuando se recuperan de sus heridas después de una batalla. [Predeterminado: habilitado]" />
 		<string id="HOKBOMS_jqX8e" text="Utilice el modificador de tasa de aprendizaje" />
-		<string id="HOKBOMS_bZ2sg" text="La experiencia calculada se calculará a través del modificador de tasa de aprendizaje, tal como lo prevé el juego. Si está deshabilitada, los héroes obtendrán la experiencia calculada sin procesar tal como está (como si la tasa de aprendizaje fuera x1). [Predeterminado: Deshabilitado]" />
+		<string id="HOKBOMS_bZ2sg" text="La experiencia calculada pasa por la tasa de aprendizaje del héroe (enfoque/atributos) y también otorga XP de nivel de personaje, como en el juego base. Si está deshabilitado, se omiten la tasa de aprendizaje y la XP de nivel; los multiplicadores globales de XP siguen aplicándose. [Predeterminado: Deshabilitado]" />
 		<string id="HOKBOMS_73qfZ" text="Divisor de porcentaje de experiencia" />
 		<string id="HOKBOMS_QJk86" text="(Umbral de habilidad de medicina / Habilidad de medicina actual del héroe) / Divisor de porcentaje de experiencia = Porcentaje para ganar experiencia para la habilidad de medicina del héroe. [Predeterminado: 200]" />
+		<string id="HOKBOMS_Mxph1" text="Experiencia máxima por hora (%)" />
+		<string id="HOKBOMS_Mxph2" text="Limita la experiencia de medicina ganada por hora a este porcentaje de un nivel de habilidad. Evita que héroes con habilidad muy baja ganen varios niveles por hora. [Predeterminado: 10]" />
 		<string id="HOKBOMS_q6hG1" text="Configuración de depuración" />
 		<string id="HOKBOMS_rZdVS" text="Mostrar información de curación" />
 		<string id="HOKBOMS_O9bNV" text="Muestra qué héroe específico mata a un enemigo y cuánta salud recupera después de matarlo.\nTambién muestra un número flotante calculado que se redondea para determinar la cantidad de curación real en un número entero.\nFórmula: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Predeterminado: Deshabilitado]" />

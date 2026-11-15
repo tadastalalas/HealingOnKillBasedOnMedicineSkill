@@ -10,20 +10,22 @@
 		<string id="HOKBOMS_WxWoy" text="Tıp Becerisine Dayalı Öldürme Üzerine İyileşme" />
 		<string id="HOKBOMS_mfxHR" text="Ana değişiklik ayarları" />
 		<string id="HOKBOMS_qwsYu" text="Öldürülen düşmanın iyileşmesi" />
-		<string id="HOKBOMS_YikUB" text="Bu değişikliği etkinleştir/devre dışı bırak. [Varsayılan: Etkin]" />
+		<string id="HOKBOMS_YikUB" text="Bu değişikliği etkinleştir/devre dışı bırak.\nBir kahramanı yere sermek x2 iyileştirir; öldürmek (sadece bayıltmak değil) ayrıca x2 iyileştirir. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_UkXap" text="Tıp beceri eşiği" />
 		<string id="HOKBOMS_d0Tuf" text="İyileştirme durduğunda maksimum ilaç becerisi artar.\nBu beceri seviyesinde kahraman aşağıdaki 'Maksimum iyileştirme miktarı' ayarıyla iyileştirilir. [Varsayılan: 300]" />
 		<string id="HOKBOMS_ccEcT" text="Maksimum iyileşme miktarı" />
-		<string id="HOKBOMS_WvB9h" text="Bir kahramanın ilaç becerisi 'Tıp becerisi eşiğine' ulaştığında düşman öldürmesi durumunda iyileştirebileceği maksimum sağlık miktarı. [Varsayılan: 10]" />
+		<string id="HOKBOMS_WvB9h" text="'Tıp becerisi eşiğinde' çarpanlar öncesi temel iyileştirme miktarı. Kahraman/NPC çarpanları, bir kahramanı yere serme (x2) ve öldürme (x2) bunun üzerine uygulanır ve bu değeri aşabilir. [Varsayılan: 10]" />
 		<string id="HOKBOMS_9d2gl" text="Ekranda kahramana karşı kahraman bildirimini göster" />
 		<string id="HOKBOMS_DnQYP" text="Herhangi bir kahraman başka bir kahramanı devirdiğinde ekranda bildirim gösterir. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_RTLLF" text="Tıp becerisi ilerleme ayarlamaları" />
 		<string id="HOKBOMS_Lc0vb" text="İyileşirken tıp deneyimi kazanın" />
 		<string id="HOKBOMS_3gKf6" text="Oyundaki her canlı kahraman, savaştan sonra yaralarından iyileşirken tıp becerisi deneyimi kazanır. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_jqX8e" text="Öğrenme oranı değiştiricisini kullan" />
-		<string id="HOKBOMS_bZ2sg" text="Hesaplanan deneyim, oyun tarafından amaçlandığı gibi öğrenme oranı değiştiricisinden geçecektir. Devre dışı bırakılırsa, kahramanlar ham hesaplanan deneyimi olduğu gibi alacaktır (sanki öğrenme oranı x1'miş gibi). [Varsayılan: Dışı]" />
+		<string id="HOKBOMS_bZ2sg" text="Hesaplanan deneyim, kahramanın öğrenme oranından (odak/nitelikler) geçer ve orijinal oyundaki gibi karakter seviyesi TP'si de verir. Devre dışı bırakılırsa öğrenme oranı ve karakter seviyesi TP'si atlanır; genel TP çarpanları yine uygulanır. [Varsayılan: Dışı]" />
 		<string id="HOKBOMS_73qfZ" text="Deneyim yüzdesi böleni" />
 		<string id="HOKBOMS_QJk86" text="(Tıp becerisi eşiği / Mevcut kahramanın tıp becerisi) / Deneyim yüzdesi böleni = Kahramanın tıp becerisi için kazanılacak deneyim yüzdesi. [Varsayılan: 200]" />
+		<string id="HOKBOMS_Mxph1" text="Saat başına maksimum deneyim (%)" />
+		<string id="HOKBOMS_Mxph2" text="Saat başına kazanılan tıp deneyimini bir beceri seviyesinin bu yüzdesiyle sınırlar. Çok düşük becerili kahramanların saatte birkaç seviye kazanmasını engeller. [Varsayılan: 10]" />
 		<string id="HOKBOMS_q6hG1" text="Hata ayıklama ayarları" />
 		<string id="HOKBOMS_rZdVS" text="Şifa bilgilerini göster" />
 		<string id="HOKBOMS_O9bNV" text="Hangi belirli kahramanın bir düşmanı öldürdüğünü ve öldürdükten sonra ne kadar can iyileştirdiğini gösterir.\nAyrıca, tam sayı cinsinden gerçek iyileştirme miktarını belirlemek için yuvarlanan hesaplanmış yüzen sayıyı gösterir.\nFormül: currentMedSkill / (maxMedSkillThreshold / maxHPToHeal). [Varsayılan: Devre Dışı]" />
