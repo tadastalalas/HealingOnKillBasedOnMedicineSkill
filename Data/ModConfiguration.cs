@@ -21,7 +21,7 @@ public class ModConfiguration
     public const int NpcHeroesHealingMultiplierMin = 1;
     public const int NpcHeroesHealingMultiplierMax = 20;
     public const bool AllHeroesReceiveMedicineExpWhenWoundedDefault = true;
-    public const bool UseLearningRateModifierDefault = false;
+    public const bool UseLearningRateModifierDefault = true;
     public const int ExpPercentageDivisorDefault = 200;
     public const int ExpPercentageDivisorMin = 20;
     public const int ExpPercentageDivisorMax = 400;

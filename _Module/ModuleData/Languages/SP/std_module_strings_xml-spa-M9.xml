@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="Gana experiencia en medicina al curar" />
 		<string id="HOKBOMS_3gKf6" text="Todos los héroes vivos del juego obtienen experiencia en la habilidad de medicina cuando se recuperan de sus heridas después de una batalla. [Predeterminado: habilitado]" />
 		<string id="HOKBOMS_jqX8e" text="Utilice el modificador de tasa de aprendizaje" />
-		<string id="HOKBOMS_bZ2sg" text="La experiencia calculada pasa por la tasa de aprendizaje del héroe (enfoque/atributos) y también otorga XP de nivel de personaje, como en el juego base. Si está deshabilitado, se omiten la tasa de aprendizaje y la XP de nivel; los multiplicadores globales de XP siguen aplicándose. [Predeterminado: Deshabilitado]" />
+		<string id="HOKBOMS_bZ2sg" text="La experiencia calculada pasa por la tasa de aprendizaje del héroe (enfoque/atributos) y también otorga XP de nivel de personaje, como en el juego base. Si está deshabilitado, se omiten la tasa de aprendizaje y la XP de nivel; los multiplicadores globales de XP siguen aplicándose. [Predeterminado: Habilitado]" />
 		<string id="HOKBOMS_73qfZ" text="Divisor de porcentaje de experiencia" />
 		<string id="HOKBOMS_QJk86" text="(Umbral de habilidad de medicina / Habilidad de medicina actual del héroe) / Divisor de porcentaje de experiencia = Porcentaje para ganar experiencia para la habilidad de medicina del héroe. [Predeterminado: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Experiencia máxima por hora (%)" />

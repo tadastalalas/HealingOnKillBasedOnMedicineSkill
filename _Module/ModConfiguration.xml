@@ -11,7 +11,7 @@
     </MainModificationSettings>
     <MedicineSkillProgressionAdjustments>
         <AllHeroesReceiveMedicineExpWhenWounded>true</AllHeroesReceiveMedicineExpWhenWounded>
-        <UseLearningRateModifier>false</UseLearningRateModifier>
+        <UseLearningRateModifier>true</UseLearningRateModifier>
         <ExpPercentageDivisor>200</ExpPercentageDivisor>
         <MaxExpPercentPerHour>10</MaxExpPercentPerHour>
     </MedicineSkillProgressionAdjustments>

@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="Gagnez de l'expérience en médecine en soignant" />
 		<string id="HOKBOMS_3gKf6" text="Chaque héros vivant dans le jeu obtient de l'expérience en médecine lorsqu'il guérit de ses blessures après une bataille. [Par défaut : Activé]" />
 		<string id="HOKBOMS_jqX8e" text="Utiliser le modificateur de taux d'apprentissage" />
-		<string id="HOKBOMS_bZ2sg" text="L'expérience calculée passe par le taux d'apprentissage du héros (focus/attributs) et accorde aussi de l'XP de niveau de personnage, comme dans le jeu de base. Si désactivé, le taux d'apprentissage et l'XP de niveau sont ignorés ; les multiplicateurs d'XP globaux s'appliquent toujours. [Par défaut : désactivé]" />
+		<string id="HOKBOMS_bZ2sg" text="L'expérience calculée passe par le taux d'apprentissage du héros (focus/attributs) et accorde aussi de l'XP de niveau de personnage, comme dans le jeu de base. Si désactivé, le taux d'apprentissage et l'XP de niveau sont ignorés ; les multiplicateurs d'XP globaux s'appliquent toujours. [Par défaut : activé]" />
 		<string id="HOKBOMS_73qfZ" text="Diviseur de pourcentage d'expérience" />
 		<string id="HOKBOMS_QJk86" text="(Seuil de compétence en médecine / Compétence actuelle en médecine du héros) / Diviseur de pourcentage d'expérience = Pourcentage pour gagner de l'expérience pour la compétence en médecine du héros. [Par défaut : 200]" />
 				<string id="HOKBOMS_Mxph1" text="Expérience maximale par heure (%)" />

@@ -41,7 +41,7 @@ internal static class Texts
         public const string AllHeroesReceiveMedicineExpWhenWounded = "{=HOKBOMS_Lc0vb}Earn medicine experience when healing";
         public const string AllHeroesReceiveMedicineExpWhenWoundedHint = "{=HOKBOMS_3gKf6}Every alive hero in the game gets medicine skill experience when hero is healing from wounds after battle. [Default: Enabled]";
         public const string UseLearningRateModifier = "{=HOKBOMS_jqX8e}Use learning rate modifier";
-        public const string UseLearningRateModifierHint = "{=HOKBOMS_bZ2sg}Calculated experience goes through the hero's learning rate (focus/attributes) and also grants character-level XP, as in vanilla. If disabled, learning rate and character-level XP are skipped; global XP multipliers still apply. [Default: Disabled]";
+        public const string UseLearningRateModifierHint = "{=HOKBOMS_bZ2sg}Calculated experience goes through the hero's learning rate (focus/attributes) and also grants character-level XP, as in vanilla. If disabled, learning rate and character-level XP are skipped; global XP multipliers still apply. [Default: Enabled]";
         public const string ExpPercentageDivisor = "{=HOKBOMS_73qfZ}Experience percentage divisor";
         public const string ExpPercentageDivisorHint = "{=HOKBOMS_QJk86}(Medicine skill threshold / Current hero's medicine skill) / Experience percentage divisor = Percentage to earn experience for hero's medicine skill. [Default: 200]";
         public const string MaxExpPercentPerHour = "{=HOKBOMS_Mxph1}Maximum experience per hour (%)";

@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="Earn medicine experience when healing" />
 		<string id="HOKBOMS_3gKf6" text="Every alive hero in the game gets medicine skill experience when hero is healing from wounds after battle. [Default: Enabled]" />
 		<string id="HOKBOMS_jqX8e" text="Use learning rate modifier" />
-		<string id="HOKBOMS_bZ2sg" text="Calculated experience goes through the hero's learning rate (focus/attributes) and also grants character-level XP, as in vanilla. If disabled, learning rate and character-level XP are skipped; global XP multipliers still apply. [Default: Disabled]" />
+		<string id="HOKBOMS_bZ2sg" text="Calculated experience goes through the hero's learning rate (focus/attributes) and also grants character-level XP, as in vanilla. If disabled, learning rate and character-level XP are skipped; global XP multipliers still apply. [Default: Enabled]" />
 		<string id="HOKBOMS_73qfZ" text="Experience percentage divisor" />
 		<string id="HOKBOMS_QJk86" text="(Medicine skill threshold / Current hero's medicine skill) / Experience percentage divisor = Percentage to earn experience for hero's medicine skill. [Default: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Maximum experience per hour (%)" />

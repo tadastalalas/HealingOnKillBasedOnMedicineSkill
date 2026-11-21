@@ -38,7 +38,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffd966]NPC heroes's healing multiplier[/color] - 1 to 20, default [color=#93c47d]2[/color]
 [color=#6fa8dc]Medicine skill progression adjustments[/color]
 [color=#ffd966]Earn medicine experience when healing[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Use learning rate modifier[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]Use learning rate modifier[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]Experience percentage divisor[/color] - 20 to 400, default [color=#93c47d]200[/color] (lower = faster experience)
 [color=#ffd966]Maximum experience per hour (%)[/color] - 1 to 100, default [color=#93c47d]10[/color]
 [color=#6fa8dc]Technical settings[/color]
@@ -72,7 +72,7 @@ Medicine skill [color=#93c47d]16[/color] - [color=#93c47d]9.37[/color]% of a lev
 Medicine skill [color=#93c47d]73[/color] - [color=#93c47d]2.05[/color]% of a level every hour
 Medicine skill [color=#93c47d]154[/color] - [color=#93c47d]0.97[/color]% of a level every hour
 Medicine skill [color=#93c47d]239[/color] - [color=#93c47d]0.62[/color]% of a level every hour
-"Use learning rate modifier" is off by default: the experience is added as calculated (x1) and no character-level experience is granted. When on, the hero's focus points and attributes scale the experience and character-level experience is granted, like in vanilla. Global experience multipliers always apply.
+"Use learning rate modifier" is on by default: the hero's focus points and attributes scale the experience and character-level experience is granted, like in vanilla. When off, the experience is added as calculated (x1) and no character-level experience is granted. Global experience multipliers always apply.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
 [color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color], [color=#93c47d]1.4.7[/color] in the same download. The mod picks the right files for your game by itself.
@@ -100,7 +100,7 @@ Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/colo
 [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
 Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
-[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/Healing-On-Kill-Based-On-Medicine-Skill]https://github.com/tadastalalas/Healing-On-Kill-Based-On-Medicine-Skill[/url]
+[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill]https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill[/url]
 [color=#a4c2f4]Issues, Suggestions & Other Miscellaneous:[/color] [url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
 [color=#a4c2f4]Comprehensive Bannerlord Modding Guide:[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
 [color=#a4c2f4]Other Mods:[/color] [url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
