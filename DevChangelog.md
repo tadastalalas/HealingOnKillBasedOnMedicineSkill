@@ -1,5 +1,14 @@
 # HealingOnKillBasedOnMedicineSkill — Developer changelog
 
+## HOKBOMS v1.5.7.1
+
+- `UseLearningRateModifier` default false -> true, so medicine XP follows vanilla (learning rate, learning limit, character-level XP).
+  - `Data\ModConfiguration.cs` `UseLearningRateModifierDefault`, `_Module\ModConfiguration.xml`, hint `HOKBOMS_bZ2sg` "[Default: Enabled]" in `Core\Texts.cs` and all 13 language files, `NexusDescription.txt`.
+  - Existing MCM json2 settings keep their saved value; only new MCM installs and the XML fallback get the new default.
+  - Balance note: `ExpPercentageDivisor` 200 was tuned with the modifier off; with it on, low-focus heroes gain less and AI heroes also gain character-level XP every hour.
+- Save compatibility: none (no saved data).
+- Test: new MCM profile and XML-only; in a campaign, a wounded companion with 0 and 5 Medicine focus gets different hourly XP (`LoggingEnabled`) and some character-level XP.
+
 ## HOKBOMS v1.5.7.0
 
 - Migrated the mod to the multi-version standard (one code base, one DLL per game version, Bannerlord.ModuleLoader).

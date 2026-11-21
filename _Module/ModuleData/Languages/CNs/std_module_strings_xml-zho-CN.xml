@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="治疗时获得医学经验" />
 		<string id="HOKBOMS_3gKf6" text="游戏中所有存活的英雄在战斗后治疗伤口时，都会获得医疗技能经验。[默认：启用]" />
 		<string id="HOKBOMS_jqX8e" text="使用学习率修改器" />
-		<string id="HOKBOMS_bZ2sg" text="计算出的经验会经过英雄的学习率（专注/属性），并像原版一样同时给予角色等级经验。禁用时将跳过学习率和角色等级经验；全局经验倍率仍然生效。[默认：禁用]" />
+		<string id="HOKBOMS_bZ2sg" text="计算出的经验会经过英雄的学习率（专注/属性），并像原版一样同时给予角色等级经验。禁用时将跳过学习率和角色等级经验；全局经验倍率仍然生效。[默认：启用]" />
 		<string id="HOKBOMS_73qfZ" text="经验百分比除数" />
 		<string id="HOKBOMS_QJk86" text="（医术门槛 / 当前英雄医术）/ 经验百分比除数 = 英雄医术获得经验的百分比。[默认值：200]" />
 		<string id="HOKBOMS_Mxph1" text="每小时最大经验（%）" />

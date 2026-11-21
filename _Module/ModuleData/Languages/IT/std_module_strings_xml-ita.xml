@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="Guadagna esperienza in medicina durante la guarigione" />
 		<string id="HOKBOMS_3gKf6" text="Ogni eroe vivo nel gioco ottiene esperienza nelle abilità di medicina quando l'eroe guarisce dalle ferite dopo la battaglia. [Predefinito: Abilitato]" />
 		<string id="HOKBOMS_jqX8e" text="Utilizzare il modificatore del tasso di apprendimento" />
-		<string id="HOKBOMS_bZ2sg" text="L'esperienza calcolata passa attraverso il tasso di apprendimento dell'eroe (focus/attributi) e concede anche PE di livello personaggio, come nel gioco base. Se disabilitato, tasso di apprendimento e PE di livello vengono saltati; i moltiplicatori PE globali si applicano comunque. [Default: Disabilitato]" />
+		<string id="HOKBOMS_bZ2sg" text="L'esperienza calcolata passa attraverso il tasso di apprendimento dell'eroe (focus/attributi) e concede anche PE di livello personaggio, come nel gioco base. Se disabilitato, tasso di apprendimento e PE di livello vengono saltati; i moltiplicatori PE globali si applicano comunque. [Default: Abilitato]" />
 		<string id="HOKBOMS_73qfZ" text="Divisore percentuale dell'esperienza" />
 		<string id="HOKBOMS_QJk86" text="(Soglia abilità medicina / Abilità medicina attuale dell'eroe) / Divisore percentuale esperienza = Percentuale per guadagnare esperienza per l'abilità medicina dell'eroe. [Default: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Esperienza massima per ora (%)" />

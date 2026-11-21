@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="İyileşirken tıp deneyimi kazanın" />
 		<string id="HOKBOMS_3gKf6" text="Oyundaki her canlı kahraman, savaştan sonra yaralarından iyileşirken tıp becerisi deneyimi kazanır. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_jqX8e" text="Öğrenme oranı değiştiricisini kullan" />
-		<string id="HOKBOMS_bZ2sg" text="Hesaplanan deneyim, kahramanın öğrenme oranından (odak/nitelikler) geçer ve orijinal oyundaki gibi karakter seviyesi TP'si de verir. Devre dışı bırakılırsa öğrenme oranı ve karakter seviyesi TP'si atlanır; genel TP çarpanları yine uygulanır. [Varsayılan: Dışı]" />
+		<string id="HOKBOMS_bZ2sg" text="Hesaplanan deneyim, kahramanın öğrenme oranından (odak/nitelikler) geçer ve orijinal oyundaki gibi karakter seviyesi TP'si de verir. Devre dışı bırakılırsa öğrenme oranı ve karakter seviyesi TP'si atlanır; genel TP çarpanları yine uygulanır. [Varsayılan: Etkin]" />
 		<string id="HOKBOMS_73qfZ" text="Deneyim yüzdesi böleni" />
 		<string id="HOKBOMS_QJk86" text="(Tıp becerisi eşiği / Mevcut kahramanın tıp becerisi) / Deneyim yüzdesi böleni = Kahramanın tıp becerisi için kazanılacak deneyim yüzdesi. [Varsayılan: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Saat başına maksimum deneyim (%)" />

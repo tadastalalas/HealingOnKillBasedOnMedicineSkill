@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="治療時獲得醫學經驗" />
 		<string id="HOKBOMS_3gKf6" text="遊戲中的每個活著的英雄在戰鬥後治療傷口時都會獲得醫療技能經驗。 [預設：啟用]" />
 		<string id="HOKBOMS_jqX8e" text="使用學習率修改器" />
-		<string id="HOKBOMS_bZ2sg" text="計算出的經驗會經過英雄的學習率（專注/屬性），並像原版一樣同時給予角色等級經驗。停用時將跳過學習率和角色等級經驗；全域經驗倍率仍然生效。 [預設：停用]" />
+		<string id="HOKBOMS_bZ2sg" text="計算出的經驗會經過英雄的學習率（專注/屬性），並像原版一樣同時給予角色等級經驗。停用時將跳過學習率和角色等級經驗；全域經驗倍率仍然生效。 [預設：啟用]" />
 		<string id="HOKBOMS_73qfZ" text="經驗百分比除數" />
 		<string id="HOKBOMS_QJk86" text="（醫術門檻/當前英雄醫術）/經驗百分比除數=英雄醫術獲得經驗的百分比。 [預設值：200]" />
 		<string id="HOKBOMS_Mxph1" text="每小時最大經驗（%）" />

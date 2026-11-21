@@ -1,3 +1,8 @@
+HOKBOMS v1.5.7.1 :
+
+- "Use learning rate modifier" (Medicine skill progression adjustments) is now on by default: medicine experience from healing depends on focus points and attributes and also gives character-level experience, like in vanilla.
+	With MCM your current setting is kept; switch it on yourself to use the new default.
+
 HOKBOMS v1.5.7.0 :
 
 - Updated for game version 1.5.7. Game versions 1.5.7, 1.4.8 and 1.4.7 are in the same download.

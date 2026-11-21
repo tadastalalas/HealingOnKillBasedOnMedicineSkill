@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="Zdobywaj doświadczenie w medycynie podczas leczenia" />
 		<string id="HOKBOMS_3gKf6" text="Każdy żywy bohater w grze otrzymuje doświadczenie w umiejętnościach medycznych, gdy bohater leczy rany po bitwie. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_jqX8e" text="Użyj modyfikatora szybkości uczenia się" />
-		<string id="HOKBOMS_bZ2sg" text="Obliczone doświadczenie przechodzi przez współczynnik uczenia się bohatera (skupienie/atrybuty) i daje też PD poziomu postaci, jak w podstawowej grze. Jeśli wyłączone, współczynnik uczenia się i PD poziomu są pomijane; globalne mnożniki PD nadal działają. [Domyślnie: Wyłączone]" />
+		<string id="HOKBOMS_bZ2sg" text="Obliczone doświadczenie przechodzi przez współczynnik uczenia się bohatera (skupienie/atrybuty) i daje też PD poziomu postaci, jak w podstawowej grze. Jeśli wyłączone, współczynnik uczenia się i PD poziomu są pomijane; globalne mnożniki PD nadal działają. [Domyślnie: Włączone]" />
 		<string id="HOKBOMS_73qfZ" text="Dzielnik procentowy doświadczenia" />
 		<string id="HOKBOMS_QJk86" text="(Próg umiejętności medycznych / Umiejętność medyczna obecnego bohatera) / Dzielnik procentowy doświadczenia = Procent zdobywanego doświadczenia dla umiejętności medycznej bohatera. [Domyślna wartość: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Maksymalne doświadczenie na godzinę (%)" />

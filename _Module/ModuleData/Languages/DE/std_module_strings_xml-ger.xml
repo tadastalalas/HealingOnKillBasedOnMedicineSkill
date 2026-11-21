@@ -19,7 +19,7 @@
 		<string id="HOKBOMS_Lc0vb" text="Sammeln Sie Medizinerfahrung beim Heilen" />
 		<string id="HOKBOMS_3gKf6" text="Jeder lebende Held im Spiel erhält Erfahrung in der Heilkunst, wenn er nach einem Kampf seine Wunden heilt. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_jqX8e" text="Lernratenmodifikator verwenden" />
-		<string id="HOKBOMS_bZ2sg" text="Die berechnete Erfahrung geht durch die Lernrate des Helden (Fokus/Attribute) und gewährt wie im Originalspiel auch Charakterstufen-EP. Wenn deaktiviert, werden Lernrate und Charakterstufen-EP übersprungen; globale EP-Multiplikatoren gelten weiterhin. [Standard: Deaktiviert]" />
+		<string id="HOKBOMS_bZ2sg" text="Die berechnete Erfahrung geht durch die Lernrate des Helden (Fokus/Attribute) und gewährt wie im Originalspiel auch Charakterstufen-EP. Wenn deaktiviert, werden Lernrate und Charakterstufen-EP übersprungen; globale EP-Multiplikatoren gelten weiterhin. [Standard: Aktiviert]" />
 		<string id="HOKBOMS_73qfZ" text="Erfahrungsprozentsatzteiler" />
 		<string id="HOKBOMS_QJk86" text="(Schwellenwert der Medizinfertigkeit / Aktuelle Medizinfertigkeit des Helden) / Erfahrungsprozentsatz-Divisor = Prozentsatz, um Erfahrung für die Medizinfertigkeit des Helden zu erhalten. [Standard: 200]" />
 		<string id="HOKBOMS_Mxph1" text="Maximale Erfahrung pro Stunde (%)" />
