@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="Main heroe's healing will be multiplied by this number. It multiplies calculated floating number while it is not rounded yet so when medicine skill is low the increase in healing will be not substantial. Overrides [Maximum healing amount] slider above. [Default: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC heroes's healing multiplier" />
 		<string id="HOKBOMS_hoh62" text="NPC heroes's healing will be multiplied by this number. It multiplies calculated floating number while it is not rounded yet so when medicine skill is low the increase in healing will be not substantial. Overrides [Maximum healing amount] slider above. [Default: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="Show healing next to health bar" />
+		<string id="HOKBOMS_Hb9wTn4" text="Shows how much health your hero recovers (+X) next to the health bar, where the game shows damage taken. [Default: Enabled]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Technical settings" />
 		<string id="HOKBOMS_Lg4mWb9" text="Logging for debugging" />
 		<string id="HOKBOMS_h8ZpK3v" text="Writes healing and medicine experience details to the log file in the mod's logs folder (English only). [Default: Disabled]" />

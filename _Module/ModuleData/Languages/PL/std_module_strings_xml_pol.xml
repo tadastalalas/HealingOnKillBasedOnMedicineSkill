@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="Leczenie głównego bohatera zostanie pomnożone przez tę liczbę. Mnoży ona obliczoną liczbę zmiennoprzecinkową, gdy nie jest jeszcze zaokrąglona, ​​więc gdy umiejętność medycyny jest niska, wzrost leczenia nie będzie znaczący. Nadpisuje suwak [Maksymalna ilość leczenia] powyżej. [Domyślnie: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Mnożnik leczenia bohaterów NPC" />
 		<string id="HOKBOMS_hoh62" text="Leczenie bohaterów NPC zostanie pomnożone przez tę liczbę. Mnoży ona obliczoną liczbę zmiennoprzecinkową, gdy nie jest jeszcze zaokrąglona, ​​więc gdy umiejętność medycyny jest niska, wzrost leczenia nie będzie znaczący. Nadpisuje suwak [Maksymalna ilość leczenia] powyżej. [Domyślnie: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="Pokazuj leczenie obok paska zdrowia" />
+		<string id="HOKBOMS_Hb9wTn4" text="Pokazuje, ile zdrowia odzyskuje twój bohater (+X), obok paska zdrowia, tam gdzie gra pokazuje otrzymane obrażenia. [Domyślnie: Włączone]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Ustawienia techniczne" />
 		<string id="HOKBOMS_Lg4mWb9" text="Rejestrowanie do debugowania" />
 		<string id="HOKBOMS_h8ZpK3v" text="Zapisuje szczegóły leczenia i doświadczenia Medycyny w pliku dziennika w folderze logs moda (tylko po angielsku). [Domyślnie: Wyłączone]" />

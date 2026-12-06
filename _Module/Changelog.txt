@@ -1,3 +1,7 @@
+HOKBOMS v1.5.7.2 :
+
+- New setting "Show healing next to health bar" (Main modification settings, default on): when you heal on a kill or knockdown, the health you gained is shown as +X next to your health bar, where the game shows damage taken.
+
 HOKBOMS v1.5.7.1 :
 
 - "Use learning rate modifier" (Medicine skill progression adjustments) is now on by default: medicine experience from healing depends on focus points and attributes and also gives character-level experience, like in vanilla.

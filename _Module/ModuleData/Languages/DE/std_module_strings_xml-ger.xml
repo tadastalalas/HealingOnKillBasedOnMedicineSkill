@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="Die Heilung des Haupthelden wird mit dieser Zahl multipliziert. Sie multipliziert die berechnete Gleitkommazahl, ist aber noch nicht gerundet. Wenn also die Heilfertigkeit niedrig ist, ist die Steigerung der Heilung nicht wesentlich. Überschreibt den Schieberegler [Maximale Heilungsmenge] oben. [Standard: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Heilungsmultiplikator für NPC-Helden" />
 		<string id="HOKBOMS_hoh62" text="Die Heilung von NPC-Helden wird mit dieser Zahl multipliziert. Sie multipliziert die berechnete Gleitkommazahl, ist aber noch nicht gerundet. Wenn also die Medizinfertigkeit niedrig ist, ist die Steigerung der Heilung nicht wesentlich. Überschreibt den Schieberegler [Maximale Heilungsmenge] oben. [Standard: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="Heilung neben der Lebensleiste anzeigen" />
+		<string id="HOKBOMS_Hb9wTn4" text="Zeigt neben der Lebensleiste an, wie viel Gesundheit dein Held zurückgewinnt (+X), dort wo das Spiel erlittenen Schaden anzeigt. [Standard: Aktiviert]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Technische Einstellungen" />
 		<string id="HOKBOMS_Lg4mWb9" text="Protokollierung für Debugging" />
 		<string id="HOKBOMS_h8ZpK3v" text="Schreibt Details zu Heilung und Medizin-Erfahrung in die Protokolldatei im logs-Ordner der Mod (nur Englisch). [Standard: Deaktiviert]" />

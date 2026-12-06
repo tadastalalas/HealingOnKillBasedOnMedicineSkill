@@ -20,6 +20,7 @@ public class ModConfiguration
     public const int NpcHeroesHealingMultiplierDefault = 2;
     public const int NpcHeroesHealingMultiplierMin = 1;
     public const int NpcHeroesHealingMultiplierMax = 20;
+    public const bool ShowHealingNextToHealthBarDefault = true;
     public const bool AllHeroesReceiveMedicineExpWhenWoundedDefault = true;
     public const bool UseLearningRateModifierDefault = true;
     public const int ExpPercentageDivisorDefault = 200;
@@ -61,6 +62,7 @@ public class ModConfiguration
         public bool ShowWhenHeroKillsAnotherHero { get; set; } = ShowWhenHeroKillsAnotherHeroDefault;
         public int MainHeroHealingMultiplier { get; set; } = MainHeroHealingMultiplierDefault;
         public int NpcHeroesHealingMultiplier { get; set; } = NpcHeroesHealingMultiplierDefault;
+        public bool ShowHealingNextToHealthBar { get; set; } = ShowHealingNextToHealthBarDefault;
     }
 
     public class MedicineSkillProgressionAdjustmentsSection

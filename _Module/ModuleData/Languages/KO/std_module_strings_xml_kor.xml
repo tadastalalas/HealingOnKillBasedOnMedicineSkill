@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="주인공의 치유량은 이 숫자만큼 곱해집니다. 계산된 부동 소수점 수를 곱하지만 아직 반올림하지 않았기 때문에 의학 기술이 낮을 때 치유량 증가는 크지 않습니다. 위의 [최대 치유량] 슬라이더를 무시합니다. [기본값: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC 영웅의 치유 배수" />
 		<string id="HOKBOMS_hoh62" text="NPC 영웅의 치유량은 이 숫자만큼 곱해집니다. 계산된 부동 소수점 수를 곱하지만 아직 반올림하지 않았기 때문에 의학 기술이 낮을 때 치유량 증가는 크지 않습니다. 위의 [최대 치유량] 슬라이더를 무시합니다. [기본값: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="체력 바 옆에 치유량 표시" />
+		<string id="HOKBOMS_Hb9wTn4" text="게임이 받은 피해를 표시하는 체력 바 옆에 영웅이 회복한 체력 (+X)을 표시합니다. [기본값: 활성화됨]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="기술 설정" />
 		<string id="HOKBOMS_Lg4mWb9" text="디버깅을 위한 로깅" />
 		<string id="HOKBOMS_h8ZpK3v" text="치유 및 의술 경험치 세부 정보를 모드 logs 폴더의 로그 파일에 기록합니다(영어 전용). [기본값: 비활성화]" />

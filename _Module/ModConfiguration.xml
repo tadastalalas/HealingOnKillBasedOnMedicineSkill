@@ -8,6 +8,7 @@
         <ShowWhenHeroKillsAnotherHero>true</ShowWhenHeroKillsAnotherHero>
         <MainHeroHealingMultiplier>1</MainHeroHealingMultiplier>
         <NpcHeroesHealingMultiplier>2</NpcHeroesHealingMultiplier>
+        <ShowHealingNextToHealthBar>true</ShowHealingNextToHealthBar>
     </MainModificationSettings>
     <MedicineSkillProgressionAdjustments>
         <AllHeroesReceiveMedicineExpWhenWounded>true</AllHeroesReceiveMedicineExpWhenWounded>

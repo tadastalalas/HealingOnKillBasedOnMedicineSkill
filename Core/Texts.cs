@@ -14,6 +14,9 @@ internal static class Texts
             .SetTextVariable("HERO", hero)
             .SetTextVariable("AFFECTED_AGENT", affectedAgent)
             .SetTextVariable("HEAL_AMOUNT", healAmount);
+
+    internal static TextObject HealthBarHealAmount(int healAmount) =>
+        new TextObject(Ids.HealthBarHealAmount).SetTextVariable("HEAL_AMOUNT", healAmount);
     #endregion
 
     internal static class Ids
@@ -36,6 +39,8 @@ internal static class Texts
         public const string MainHeroHealingMultiplierHint = "{=HOKBOMS_q46Oj}Main heroe's healing will be multiplied by this number. It multiplies calculated floating number while it is not rounded yet so when medicine skill is low the increase in healing will be not substantial. Overrides [Maximum healing amount] slider above. [Default: 1]";
         public const string NpcHeroesHealingMultiplier = "{=HOKBOMS_2DtDS}NPC heroes's healing multiplier";
         public const string NpcHeroesHealingMultiplierHint = "{=HOKBOMS_hoh62}NPC heroes's healing will be multiplied by this number. It multiplies calculated floating number while it is not rounded yet so when medicine skill is low the increase in healing will be not substantial. Overrides [Maximum healing amount] slider above. [Default: 2]";
+        public const string ShowHealingNextToHealthBar = "{=HOKBOMS_Hb7qLx2}Show healing next to health bar";
+        public const string ShowHealingNextToHealthBarHint = "{=HOKBOMS_Hb9wTn4}Shows how much health your hero recovers (+X) next to the health bar, where the game shows damage taken. [Default: Enabled]";
 
         public const string GroupMedicineProgression = "{=HOKBOMS_RTLLF}Medicine skill progression adjustments";
         public const string AllHeroesReceiveMedicineExpWhenWounded = "{=HOKBOMS_Lc0vb}Earn medicine experience when healing";
@@ -54,6 +59,7 @@ internal static class Texts
 
         #region Healing notification
         public const string HeroKnockedDownHero = "{=HOKBOMS_93u1X}{HERO} knocked down {AFFECTED_AGENT}. Recovered {HEAL_AMOUNT} HP.";
+        public const string HealthBarHealAmount = "{=HOKBOMS_Pz3kRv8}+{HEAL_AMOUNT}";
         #endregion
     }
 }

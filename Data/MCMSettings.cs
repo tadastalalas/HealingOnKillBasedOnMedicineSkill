@@ -50,6 +50,10 @@ internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
     [SettingPropertyGroup(Texts.Ids.GroupMain, GroupOrder = 0)]
     public int NPCHeroesHealingMultiplier { get; set; } = ModConfiguration.NpcHeroesHealingMultiplierDefault;
 
+    [SettingPropertyBool(Texts.Ids.ShowHealingNextToHealthBar, Order = 7, RequireRestart = false, HintText = Texts.Ids.ShowHealingNextToHealthBarHint)]
+    [SettingPropertyGroup(Texts.Ids.GroupMain, GroupOrder = 0)]
+    public bool ShowHealingNextToHealthBar { get; set; } = ModConfiguration.ShowHealingNextToHealthBarDefault;
+
     [SettingPropertyBool(Texts.Ids.AllHeroesReceiveMedicineExpWhenWounded, Order = 0, RequireRestart = false, HintText = Texts.Ids.AllHeroesReceiveMedicineExpWhenWoundedHint)]
     [SettingPropertyGroup(Texts.Ids.GroupMedicineProgression, GroupOrder = 1)]
     public bool AllHeroesRecieveMedicineExpWhenWounded { get; set; } = ModConfiguration.AllHeroesReceiveMedicineExpWhenWoundedDefault;

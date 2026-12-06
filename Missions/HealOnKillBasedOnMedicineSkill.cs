@@ -1,5 +1,6 @@
 ﻿using HealingOnKillBasedOnMedicineSkill.Core;
 using HealingOnKillBasedOnMedicineSkill.Diagnostics;
+using HealingOnKillBasedOnMedicineSkill.UI;
 using TaleWorlds.Core;
 using TaleWorlds.MountAndBlade;
 
@@ -47,10 +48,15 @@ public class HealOnKillBasedOnMedicineSkill : MissionBehavior
         if (agentState == AgentState.Killed)
             amountToHeal *= Balance.KillHealingMultiplier;
 
+        float healthBefore = healer.Health;
         healer.Health = TaleWorlds.Library.MathF.Min(healer.Health + amountToHeal, healer.HealthLimit);
+        int healthGained = TaleWorlds.Library.MathF.Round(healer.Health - healthBefore);
 
         if (ModSettings.LoggingEnabled)
-            HokbomsLog.Debug($"{healer.Name} knocked down {affectedAgent.Name}. +{amountToHeal} HP. Medicine skill: {currentMedSkill}. Float: {calculatedNumber:F2}");
+            HokbomsLog.Debug($"{healer.Name} knocked down {affectedAgent.Name}. +{amountToHeal} HP (+{healthGained} applied). Medicine skill: {currentMedSkill}. Float: {calculatedNumber:F2}");
+
+        if (healer.IsMainAgent && healthGained > 0 && ModSettings.ShowHealingNextToHealthBar)
+            HealthBarHealFeed.Show(Mission, healthGained);
 
         if (ModSettings.ShowWhenHeroKillsAnotherHero && affectedAgent.IsHero)
             MBInformationManager.AddQuickInformation(Texts.HeroKnockedDownHero(healer.Name, affectedAgent.Name, amountToHeal), Balance.NotificationDurationMs, null, null, Balance.NotificationSoundEvent);
