@@ -34,6 +34,8 @@ internal static class ModSettings
     internal static int MainHeroHealingMultiplier => _useMcm ? McmMainHeroHealingMultiplier() : _xml.MainModificationSettings.MainHeroHealingMultiplier;
 
     internal static int NpcHeroesHealingMultiplier => _useMcm ? McmNpcHeroesHealingMultiplier() : _xml.MainModificationSettings.NpcHeroesHealingMultiplier;
+
+    internal static bool ShowHealingNextToHealthBar => _useMcm ? McmShowHealingNextToHealthBar() : _xml.MainModificationSettings.ShowHealingNextToHealthBar;
     #endregion
 
     #region Medicine skill progression adjustments
@@ -108,6 +110,9 @@ internal static class ModSettings
 
     [MethodImpl(MethodImplOptions.NoInlining)]
     private static int McmNpcHeroesHealingMultiplier() => MCMSettings.Instance?.NPCHeroesHealingMultiplier ?? ModConfiguration.NpcHeroesHealingMultiplierDefault;
+
+    [MethodImpl(MethodImplOptions.NoInlining)]
+    private static bool McmShowHealingNextToHealthBar() => MCMSettings.Instance?.ShowHealingNextToHealthBar ?? ModConfiguration.ShowHealingNextToHealthBarDefault;
 
     [MethodImpl(MethodImplOptions.NoInlining)]
     private static bool McmAllHeroesReceiveMedicineExpWhenWounded() => MCMSettings.Instance?.AllHeroesRecieveMedicineExpWhenWounded ?? ModConfiguration.AllHeroesReceiveMedicineExpWhenWoundedDefault;

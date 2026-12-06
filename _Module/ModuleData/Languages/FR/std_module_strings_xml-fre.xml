@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="Les soins du héros principal seront multipliés par ce nombre. Il multiplie le nombre flottant calculé alors qu'il n'est pas encore arrondi, donc lorsque la compétence en médecine est faible, l'augmentation des soins ne sera pas substantielle. Remplace le curseur [Quantité de soins maximale] ci-dessus. [Par défaut : 1]" />
 		<string id="HOKBOMS_2DtDS" text="Multiplicateur de soins des héros PNJ" />
 		<string id="HOKBOMS_hoh62" text="Les soins des héros PNJ seront multipliés par ce nombre. Il multiplie le nombre flottant calculé alors qu'il n'est pas encore arrondi, donc lorsque la compétence en médecine est faible, l'augmentation des soins ne sera pas substantielle. Remplace le curseur [Quantité de soins maximale] ci-dessus. [Par défaut : 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="Afficher les soins à côté de la barre de vie" />
+		<string id="HOKBOMS_Hb9wTn4" text="Affiche la quantité de santé récupérée par votre héros (+X) à côté de la barre de vie, là où le jeu affiche les dégâts subis. [Par défaut : activé]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Paramètres techniques" />
 		<string id="HOKBOMS_Lg4mWb9" text="Journalisation pour le débogage" />
 		<string id="HOKBOMS_h8ZpK3v" text="Écrit les détails des soins et de l'expérience de Médecine dans le fichier journal du dossier logs du mod (anglais uniquement). [Par défaut : désactivé]" />

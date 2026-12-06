@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="Ana kahramanın iyileştirmesi bu sayı ile çarpılacaktır. Henüz yuvarlanmamışken hesaplanan yüzen sayıyı çarpar, bu nedenle tıp becerisi düşük olduğunda iyileştirmedeki artış önemli olmayacaktır. Yukarıdaki [Maksimum iyileştirme miktarı] kaydırıcısını geçersiz kılar. [Varsayılan: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC kahramanlarının iyileştirme çarpanı" />
 		<string id="HOKBOMS_hoh62" text="NPC kahramanlarının iyileştirmesi bu sayı ile çarpılacaktır. Henüz yuvarlanmamışken hesaplanan yüzen sayıyı çarpar, bu nedenle tıp becerisi düşük olduğunda iyileştirmedeki artış önemli olmayacaktır. Yukarıdaki [Maksimum iyileştirme miktarı] kaydırıcısını geçersiz kılar. [Varsayılan: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="İyileşmeyi can çubuğunun yanında göster" />
+		<string id="HOKBOMS_Hb9wTn4" text="Kahramanınızın ne kadar can kazandığını (+X), oyunun alınan hasarı gösterdiği can çubuğunun yanında gösterir. [Varsayılan: Etkin]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Teknik ayarlar" />
 		<string id="HOKBOMS_Lg4mWb9" text="Hata ayıklama için günlük kaydı" />
 		<string id="HOKBOMS_h8ZpK3v" text="İyileşme ve Tıp deneyimi ayrıntılarını modun logs klasöründeki günlük dosyasına yazar (yalnızca İngilizce). [Varsayılan: Devre dışı]" />

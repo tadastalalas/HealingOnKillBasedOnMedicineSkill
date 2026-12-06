@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="A cura do herói principal será multiplicada por este número. Ele multiplica o número flutuante calculado enquanto ele ainda não está arredondado, então quando a habilidade de medicina estiver baixa, o aumento na cura não será substancial. Substitui o controle deslizante [Quantidade máxima de cura] acima. [Padrão: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Multiplicador de cura de heróis NPC" />
 		<string id="HOKBOMS_hoh62" text="A cura dos heróis NPC será multiplicada por este número. Ele multiplica o número flutuante calculado enquanto ele ainda não está arredondado, então quando a habilidade de medicina estiver baixa, o aumento na cura não será substancial. Substitui o controle deslizante [Quantidade máxima de cura] acima. [Padrão: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="Mostrar cura ao lado da barra de vida" />
+		<string id="HOKBOMS_Hb9wTn4" text="Mostra quanta vida seu herói recupera (+X) ao lado da barra de vida, onde o jogo mostra o dano recebido. [Padrão: Habilitado]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Configurações técnicas" />
 		<string id="HOKBOMS_Lg4mWb9" text="Registro para depuração" />
 		<string id="HOKBOMS_h8ZpK3v" text="Grava detalhes de cura e de experiência de Medicina no arquivo de log na pasta logs do mod (somente em inglês). [Padrão: Desativado]" />

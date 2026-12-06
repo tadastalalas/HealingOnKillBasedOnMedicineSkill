@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="主角的治療量將乘以該數字。它會乘以計算出的浮點數，但尚未四捨五入，因此當醫療技能較低時，治療效果的增加不會很大。覆蓋上面的[最大治療量]滑塊。 [預設值：1]" />
 		<string id="HOKBOMS_2DtDS" text="NPC英雄的治療倍數" />	
 		<string id="HOKBOMS_hoh62" text="NPC英雄的治療量將乘以該數字。它會乘以計算出的浮點數，但尚未四捨五入，因此當醫療技能較低時，治療效果的增加不會很大。覆蓋上面的[最大治療量]滑塊。 [預設值：2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="在生命條旁顯示治療量" />
+		<string id="HOKBOMS_Hb9wTn4" text="在生命條旁顯示你的英雄恢復了多少生命值 (+X)，即遊戲顯示所受傷害的位置。[預設：啟用]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="技術設定" />
 		<string id="HOKBOMS_Lg4mWb9" text="除錯日誌" />
 		<string id="HOKBOMS_h8ZpK3v" text="將治療和醫療經驗的詳細資訊寫入模組 logs 資料夾中的日誌檔案（僅限英文）。 [預設：停用]" />

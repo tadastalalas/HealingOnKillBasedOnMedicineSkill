@@ -6,6 +6,7 @@
 | Minimum healing of 1 HP | setting:EnableMinimumHealingOfOneHealth | `Missions\HealOnKillBasedOnMedicineSkill.cs` |
 | Separate main hero / NPC hero healing multipliers | setting:MainHeroHealingMultiplier, NpcHeroesHealingMultiplier | `Missions\HealOnKillBasedOnMedicineSkill.cs` |
 | Hero-vs-hero on-screen notification | setting:ShowWhenHeroKillsAnotherHero | `Missions\HealOnKillBasedOnMedicineSkill.cs`, `Core\Texts.cs` |
+| "+X" next to the player's health bar (vanilla damage feed) when the player heals on kill | setting:ShowHealingNextToHealthBar | `UI\HealthBarHealFeed.cs`, `Missions\HealOnKillBasedOnMedicineSkill.cs` |
 | Wounded heroes gain Medicine XP every hour while the game heals them (prisoners half, below the wounded limit only) | setting:AllHeroesReceiveMedicineExpWhenWounded | `Behaviors\GiveMedicineExpForWoundedHeroes.cs`, `Core\Balance.cs` |
 | Medicine XP through the hero's learning rate | setting:UseLearningRateModifier | `Behaviors\GiveMedicineExpForWoundedHeroes.cs` |
 | Hourly Medicine XP cap and divisor | setting:MaxExpPercentPerHour, ExpPercentageDivisor | `Behaviors\GiveMedicineExpForWoundedHeroes.cs` |

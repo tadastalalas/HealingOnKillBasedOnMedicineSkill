@@ -19,10 +19,11 @@
 [color=#ffd966]Hourly Medicine experience is capped to a share of one skill level (default 10%), so nobody rockets through levels.[/color]
 [color=#93c47d]The hero's learning rate can be applied to this experience.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
 [color=#ffd966]On-screen notification when a hero knocks down another hero.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Works in any battle: field, siege, hideout, arena, tournament and custom battle.[/color]
-[color=#ffd966]Logging for debugging writes the exact healing and experience numbers to a log file, for geeks.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Works with or without Mod Configuration Menu.[/color]
-[color=#ffd966]Translations for 12 languages.[/color]
+[color=#93c47d]Your health gain is shown as +X next to your health bar, where the game shows damage taken.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#ffd966]Works in any battle: field, siege, hideout, arena, tournament and custom battle.[/color]
+[color=#93c47d]Logging for debugging writes the exact healing and experience numbers to a log file, for geeks.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#ffd966]Works with or without Mod Configuration Menu.[/color]
+[color=#93c47d]Translations for 12 languages.[/color]
 
 [center][color=#6fa8dc][size=4]Additional languages included (using copilot ai translation)[/size][/color]
 Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
@@ -36,6 +37,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffd966]Show hero vs hero on-screen notification[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]Main heroe's healing multiplier[/color] - 1 to 20, default [color=#93c47d]1[/color]
 [color=#ffd966]NPC heroes's healing multiplier[/color] - 1 to 20, default [color=#93c47d]2[/color]
+[color=#ffd966]Show healing next to health bar[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Medicine skill progression adjustments[/color]
 [color=#ffd966]Earn medicine experience when healing[/color] - default [color=#6aa84f]on[/color]
 [color=#ffd966]Use learning rate modifier[/color] - default [color=#6aa84f]on[/color]
@@ -100,8 +102,8 @@ Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/colo
 [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
 Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
-[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill]https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill[/url]
-[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous:[/color] [url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
-[color=#a4c2f4]Comprehensive Bannerlord Modding Guide:[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
-[color=#a4c2f4]Other Mods:[/color] [url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
-[color=#a4c2f4]Support Me On:[/color] [url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url] [color=#a4c2f4]or[/color] [url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill]https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

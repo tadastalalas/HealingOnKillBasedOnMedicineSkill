@@ -1,5 +1,17 @@
 # HealingOnKillBasedOnMedicineSkill — Developer changelog
 
+## HOKBOMS v1.5.7.2
+
+- New `UI\HealthBarHealFeed.cs`: adds a "+X" item to the vanilla taken-damage feed next to the player health bar.
+  - Vanilla fills that feed only from `CombatLogManager.OnGenerateCombatLog` -> `MissionAgentStatusVM.OnMainAgentHit` -> `TakenDamageFeed.OnMainAgentHit`; setting `Agent.Health` never reaches it.
+  - Path: `Mission.GetMissionBehavior<MissionGauntletAgentStatus>()?.DataSource?.TakenDamageFeed.FeedList.Add(new MissionAgentDamageFeedItemVM(text, item => FeedList.Remove(item)))`. Null (no HUD / replaced HUD) -> skipped. Same in 1.4.8 and 1.5.7, no `#if`.
+  - Uses the vanilla damage-feed brush (same color as "-X").
+- `Missions\HealOnKillBasedOnMedicineSkill.cs`: shows the actually gained HP (after `HealthLimit` clamp), only for `IsMainAgent` and gain > 0. Debug log line now also logs the applied amount.
+- New setting `ShowHealingNextToHealthBar` (default true): `ModConfiguration` const + section property, `MCMSettings` (GroupMain, Order 7), `ModSettings` + NoInlining MCM accessor, `_Module\ModConfiguration.xml`.
+- New texts `HOKBOMS_Hb7qLx2`, `HOKBOMS_Hb9wTn4`, `HOKBOMS_Pz3kRv8` ("+{HEAL_AMOUNT}") in `Core\Texts.cs` and all 13 language files (after `HOKBOMS_hoh62`).
+- Save compatibility: none (no saved data). Existing MCM json2 profiles get the new key with its default.
+- Test: player with Medicine > 0, damaged, knocks down an enemy -> "+X" next to the health bar; at full health -> nothing; setting off -> nothing; companion heals -> nothing.
+
 ## HOKBOMS v1.5.7.1
 
 - `UseLearningRateModifier` default false -> true, so medicine XP follows vanilla (learning rate, learning limit, character-level XP).

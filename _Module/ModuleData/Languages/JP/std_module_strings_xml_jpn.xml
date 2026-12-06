@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="メインヒーローの回復量はこの数値で乗算されます。計算された浮動小数点数を乗算しますが、まだ四捨五入されていないため、医療スキルが低い場合は回復量の増加は大きくありません。上記の[最大回復量]スライダーを上書きします。[デフォルト: 1]" />
 		<string id="HOKBOMS_2DtDS" text="NPCヒーローの回復力乗数" />
 		<string id="HOKBOMS_hoh62" text="NPC ヒーローの回復量はこの数値で乗算されます。計算された浮動小数点数を乗算しますが、まだ四捨五入されていないため、医療スキルが低い場合は回復量の増加は大きくありません。上記の [最大回復量] スライダーを上書きします。[デフォルト: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="体力バーの横に回復量を表示" />
+		<string id="HOKBOMS_Hb9wTn4" text="ゲームが受けたダメージを表示する体力バーの横に、主人公が回復した体力 (+X) を表示します。[デフォルト: 有効]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="技術設定" />
 		<string id="HOKBOMS_Lg4mWb9" text="デバッグ用ログ" />
 		<string id="HOKBOMS_h8ZpK3v" text="回復と医療経験値の詳細をMODのlogsフォルダ内のログファイルに書き込みます（英語のみ）。[デフォルト: 無効]" />

@@ -30,6 +30,9 @@
 		<string id="HOKBOMS_q46Oj" text="La guarigione dell'eroe principale verrà moltiplicata per questo numero. Moltiplica il numero mobile calcolato finché non è ancora arrotondato, quindi quando l'abilità di medicina è bassa, l'aumento della guarigione non sarà sostanziale. Sostituisce il cursore [Quantità massima di guarigione] sopra. [Default: 1]" />
 		<string id="HOKBOMS_2DtDS" text="Moltiplicatore di guarigione degli eroi PNG" />
 		<string id="HOKBOMS_hoh62" text="La guarigione degli eroi NPC verrà moltiplicata per questo numero. Moltiplica il numero mobile calcolato finché non è ancora arrotondato, quindi quando l'abilità di medicina è bassa, l'aumento della guarigione non sarà sostanziale. Sostituisce il cursore [Quantità massima di guarigione] sopra. [Default: 2]" />
+		<string id="HOKBOMS_Hb7qLx2" text="Mostra la guarigione accanto alla barra della salute" />
+		<string id="HOKBOMS_Hb9wTn4" text="Mostra quanta salute recupera il tuo eroe (+X) accanto alla barra della salute, dove il gioco mostra i danni subiti. [Predefinito: Abilitato]" />
+		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="Impostazioni tecniche" />
 		<string id="HOKBOMS_Lg4mWb9" text="Registrazione per il debug" />
 		<string id="HOKBOMS_h8ZpK3v" text="Scrive i dettagli di cura ed esperienza in Medicina nel file di log nella cartella logs della mod (solo in inglese). [Default: Disabilitato]" />
