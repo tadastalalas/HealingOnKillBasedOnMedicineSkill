@@ -1,3 +1,7 @@
+HOKBOMS v1.5.7.3 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+
 HOKBOMS v1.5.7.2 :
 
 - New setting "Show healing next to health bar" (Main modification settings, default on): when you heal on a kill or knockdown, the health you gained is shown as +X next to your health bar, where the game shows damage taken.
@@ -5,7 +9,7 @@ HOKBOMS v1.5.7.2 :
 HOKBOMS v1.5.7.1 :
 
 - "Use learning rate modifier" (Medicine skill progression adjustments) is now on by default: medicine experience from healing depends on focus points and attributes and also gives character-level experience, like in vanilla.
-	With MCM your current setting is kept; switch it on yourself to use the new default.
+   With MCM your current setting is kept; switch it on yourself to use the new default.
 
 HOKBOMS v1.5.7.0 :
 
@@ -13,5 +17,5 @@ HOKBOMS v1.5.7.0 :
 - MCM is no longer a hard requirement. If MCM is not installed, use the ModConfiguration.xml file in the mod folder to configure the mod.
 - StoryMode is no longer a required module.
 - Removed the "Debug settings" group ("Show healing information", "Show medicine experience information").
-	New setting "Logging for debugging" (Technical settings, default off) writes the same healing and medicine experience details to Modules\HealingOnKillBasedOnMedicineSkill\logs instead of the screen.
+   New setting "Logging for debugging" (Technical settings, default off) writes the same healing and medicine experience details to Modules\HealingOnKillBasedOnMedicineSkill\logs instead of the screen.
 - Fixed setting hints showing "\n" instead of a line break.

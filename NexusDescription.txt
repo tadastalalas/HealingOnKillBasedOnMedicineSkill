@@ -1,106 +1,135 @@
 [center][size=4]Heroes [color=#93c47d]heal when they knock down an enemy[/color], based on their [color=#93c47d]Medicine skill[/color].[/size]
 [size=3]The higher the Medicine skill, the more health is recovered. Wounded heroes also gain [color=#93c47d]Medicine experience[/color] while they recover, so NPC heroes benefit from this mod too.[/size]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7, 1.4.8, 1.4.7.[/size][/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
 
 [img]https://i.ibb.co/xKkmKB4R/Med-Icon.png[/img]
 
 [img]https://i.ibb.co/WPrxj5W/On-Screen-Message.png[/img][/center]
 
-[color=#ffff00][size=4]Features[/size][/color]
-[color=#ffd966]Just plug and play - no need to change anything for a vanilla-like experience.[/color]
-[color=#93c47d]Every hero in a battle heals when they knock down an enemy, scaled by their Medicine skill.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Knocking down another hero heals x2. Killing an enemy outright (not just knocking out) heals a further x2.[/color]
-[color=#93c47d]Mounted heroes are credited for kills made by their horse.[/color]
-[color=#ffd966]Only enemy kills count - friendly fire and ally kills do not heal.[/color]
-[color=#93c47d]Main hero (default x1) and NPC heroes (default x2) have separate healing multipliers.[/color]
-[color=#ffd966]Minimum healing of 1 HP even with very low Medicine skill.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]All heroes gain Medicine experience every hour while recovering from wounds. Low-skill heroes learn faster, high-skill heroes slower.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Hourly Medicine experience is capped to a share of one skill level (default 10%), so nobody rockets through levels.[/color]
-[color=#93c47d]The hero's learning rate can be applied to this experience.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]On-screen notification when a hero knocks down another hero.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Your health gain is shown as +X next to your health bar, where the game shows damage taken.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Works in any battle: field, siege, hideout, arena, tournament and custom battle.[/color]
-[color=#93c47d]Logging for debugging writes the exact healing and experience numbers to a log file, for geeks.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Works with or without Mod Configuration Menu.[/color]
-[color=#93c47d]Translations for 12 languages.[/color]
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   In the unmodded game, a hero's Medicine skill does not bring back health in the middle of a fight.
 
-[center][color=#6fa8dc][size=4]Additional languages included (using copilot ai translation)[/size][/color]
+[color=#e06666]   Health you lose in a battle stays lost until the battle is over, no matter how good a healer you are.[/color]
+[color=#ea9999]   Outside of battle, the experience for healing goes to the party's surgeon. Everyone else learns nothing from their own wounds.[/color]
+
+[color=#93c47d][size=4]   This mod changes that.[/size][/color]
+
+   Now [color=#93c47d]every enemy a hero knocks down gives back some health[/color], for you, your companions and every lord. And a wounded hero [color=#93c47d]learns Medicine while recovering[/color], so it gets better with time.
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it and play.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] Everything important is already on. The settings are only there if you want to change something.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It writes nothing into your save, so you can also remove it anytime.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It needs nothing else.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that also [color=#e06666]heal heroes in battle[/color] add to it, then heroes heal more. If you see something strange with another mod, tell me.
+[color=#6fa8dc]   Does it work in custom battles? [/color][color=#93c47d]Yes.[/color] Only the Medicine experience is for campaigns.
+
+[color=#ffff00][size=4]What's new in v1.5.7.3 (since v1.5.7.2)[/size][/color]
+[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#6fa8dc][size=3]Healing in battle[/size][/color]
+[color=#ffd966]   Every hero in a battle heals when they knock down an enemy. More Medicine skill means more health.[/color]
+[color=#93c47d]   Knocking down another hero heals twice as much. Killing an enemy instead of knocking them out doubles it again.[/color]
+[color=#ffd966]   Kills made by a hero's horse count for the rider.[/color]
+[color=#93c47d]   Only enemies count. Hitting your own men never heals.[/color]
+[color=#ffd966]   Even a hero with very low Medicine skill gets at least 1 health.[/color]
+[color=#93c47d]   NPC heroes heal twice as much as you do by default. Both can be changed.[/color]
+[color=#ffd966]   It works in every battle: field, siege, hideout, arena, tournament and custom battle.[/color]
+
+[color=#6fa8dc][size=3]Medicine experience from wounds[/size][/color]
+[color=#ffd966]   All heroes gain Medicine experience every hour while they recover from their wounds.[/color]
+[color=#93c47d]   Low-skill heroes learn faster, high-skill heroes slower.[/color]
+[color=#ffd966]   It is limited to 10% of a skill level per hour, so nobody jumps through the levels.[/color]
+[color=#93c47d]   Focus points and attributes count, as with all other experience in the game.[/color]
+
+[color=#6fa8dc][size=3]You see it[/size][/color]
+[color=#ffd966]   Your healing is shown as +X next to your health bar, where the game shows the damage you take.[/color]
+[color=#93c47d]   A message appears when a hero knocks down another hero.[/color]
+
+[color=#ffff00][size=4]How healing works[/size][/color]
+   Health = Medicine skill / (Medicine skill threshold / Maximum healing amount), rounded to whole numbers.
+   Example: 68 / (300 / 10) = 2.26, so the hero heals [color=#93c47d]2[/color] health.
+   The multipliers come on top: your own or the NPC multiplier, a hero knocked down (x2), an enemy killed (x2). So the result can be higher than "Maximum healing amount".
+
+[color=#6fa8dc]With the default values (main hero, x1)[/color]
+   Medicine skill [color=#93c47d]16[/color] heals [color=#93c47d]1[/color]
+   Medicine skill [color=#93c47d]73[/color] heals [color=#93c47d]2[/color]
+   Medicine skill [color=#93c47d]154[/color] heals [color=#93c47d]5[/color]
+   Medicine skill [color=#93c47d]239[/color] heals [color=#93c47d]8[/color]
+
+   You can change all of it. For example, you can heal 10 health with only 50 Medicine skill.
+
+[color=#ffff00][size=4]How Medicine experience works[/size][/color]
+   A hero gains experience every hour while the game is healing them:
+[color=#ffd966]   In a party[/color] that is not in a battle and not starving.
+[color=#93c47d]   In a settlement[/color] without a party.
+[color=#ffd966]   As a prisoner[/color], but only half as much, and only up to the point where the game heals prisoners.
+   Children gain nothing.
+
+   Experience = ((Medicine skill threshold / Medicine skill) / Experience percentage divisor) x the experience for one Medicine level.
+   Example: ((300 / 68) / 200) x 3056 = [color=#93c47d]67[/color] experience, 2.2% of a level.
+
+[color=#6fa8dc]With the default values (learning rate x1)[/color]
+   Medicine skill [color=#93c47d]16[/color] gains [color=#93c47d]9.37%[/color] of a level every hour
+   Medicine skill [color=#93c47d]73[/color] gains [color=#93c47d]2.05%[/color]
+   Medicine skill [color=#93c47d]154[/color] gains [color=#93c47d]0.97%[/color]
+   Medicine skill [color=#93c47d]239[/color] gains [color=#93c47d]0.62%[/color]
+
+   With [color=#ffd966]Use learning rate modifier[/color] on, focus points and attributes change this number, and the hero also gains character-level experience. With it off, the number is used as it is.
+
+[center][color=#6fa8dc][size=4]Additional languages included (using AI translation)[/size][/color]
 Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
 
 [color=#ffff00][size=4]Settings[/size][/color]
 [color=#6fa8dc]Main modification settings[/color]
-[color=#ffd966]Healing on enemy killed[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Minimum healing of 1 health[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Medicine skill threshold[/color] - 50 to 600, default [color=#93c47d]300[/color] (the skill level where healing stops increasing)
-[color=#ffd966]Maximum healing amount[/color] - 1 to 20, default [color=#93c47d]10[/color] (healing at the threshold, before multipliers)
-[color=#ffd966]Show hero vs hero on-screen notification[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Main heroe's healing multiplier[/color] - 1 to 20, default [color=#93c47d]1[/color]
-[color=#ffd966]NPC heroes's healing multiplier[/color] - 1 to 20, default [color=#93c47d]2[/color]
-[color=#ffd966]Show healing next to health bar[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Healing on enemy killed[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Minimum healing of 1 health[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Medicine skill threshold[/color] - 50 to 600, default [color=#93c47d]300[/color] (the skill level where healing stops increasing)
+[color=#ffd966]   Maximum healing amount[/color] - 1 to 20, default [color=#93c47d]10[/color] (healing at the threshold, before multipliers)
+[color=#ffd966]   Show hero vs hero on-screen notification[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Main heroe's healing multiplier[/color] - 1 to 20, default [color=#93c47d]1[/color]
+[color=#ffd966]   NPC heroes's healing multiplier[/color] - 1 to 20, default [color=#93c47d]2[/color]
+[color=#ffd966]   Show healing next to health bar[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Medicine skill progression adjustments[/color]
-[color=#ffd966]Earn medicine experience when healing[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Use learning rate modifier[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Experience percentage divisor[/color] - 20 to 400, default [color=#93c47d]200[/color] (lower = faster experience)
-[color=#ffd966]Maximum experience per hour (%)[/color] - 1 to 100, default [color=#93c47d]10[/color]
+[color=#ffd966]   Earn medicine experience when healing[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Use learning rate modifier[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Experience percentage divisor[/color] - 20 to 400, default [color=#93c47d]200[/color] (lower = faster experience)
+[color=#ffd966]   Maximum experience per hour (%)[/color] - 1 to 100, default [color=#93c47d]10[/color]
 [color=#6fa8dc]Technical settings[/color]
-[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
 
-[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
-[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]HealingOnKillBasedOnMedicineSkill[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
-
-[color=#ffff00][size=4]How healing works[/size][/color]
-Formula: Medicine skill / (Medicine skill threshold / Maximum healing amount), rounded to whole HP.
-Example: 68 / (300 / 10) = 2.26, so the hero heals [color=#93c47d]2[/color] HP.
-Then the multipliers are applied on top: main hero / NPC multiplier, hero knocked down (x2), enemy killed outright (x2). These can go above "Maximum healing amount".
-With the default values (main hero, x1):
-Medicine skill [color=#93c47d]16[/color] - heals [color=#93c47d]1[/color] HP
-Medicine skill [color=#93c47d]73[/color] - heals [color=#93c47d]2[/color] HP
-Medicine skill [color=#93c47d]154[/color] - heals [color=#93c47d]5[/color] HP
-Medicine skill [color=#93c47d]239[/color] - heals [color=#93c47d]8[/color] HP
-You can always change the values. For example, you can heal 10 HP with only 50 Medicine skill.
-
-[color=#ffff00][size=4]How Medicine experience works[/size][/color]
-A hero gains Medicine experience every hour only while the game is actually healing them:
-[color=#ffd966]In a party, health not full, party not in a battle or starving.[/color]
-[color=#93c47d]Recovering in a settlement without a party, health not full.[/color]
-[color=#ffd966]Prisoner, health below the wounded limit (half experience - the game never heals prisoners above that limit).[/color]
-[color=#93c47d]Children do not gain experience.[/color]
-Formula: ((Medicine skill threshold / Medicine skill) / Experience percentage divisor) x experience needed for one Medicine level.
-Example: ((300 / 68) / 200) x 3056 = [color=#93c47d]67[/color] experience (2.2% of a level, learning rate x1).
-Lower the divisor to gain experience faster, raise it to gain experience slower.
-With the default values (learning rate x1):
-Medicine skill [color=#93c47d]16[/color] - [color=#93c47d]9.37[/color]% of a level every hour
-Medicine skill [color=#93c47d]73[/color] - [color=#93c47d]2.05[/color]% of a level every hour
-Medicine skill [color=#93c47d]154[/color] - [color=#93c47d]0.97[/color]% of a level every hour
-Medicine skill [color=#93c47d]239[/color] - [color=#93c47d]0.62[/color]% of a level every hour
-"Use learning rate modifier" is on by default: the hero's focus points and attributes scale the experience and character-level experience is granted, like in vanilla. When off, the experience is added as calculated (x1) and no character-level experience is granted. Global experience multipliers always apply.
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]HealingOnKillBasedOnMedicineSkill[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign or custom battle starts. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color], [color=#93c47d]1.4.7[/color] in the same download. The mod picks the right files for your game by itself.
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
-Can be added/removed [color=#93c47d]anytime[/color].
-Does [color=#93c47d]not add data[/color] to save game files.
-[color=#93c47d]No Harmony patches[/color], uses only mission and campaign events.
+   Can be added/removed [color=#93c47d]anytime[/color].
+   Does [color=#93c47d]not add data[/color] to save game files.
+[color=#93c47d]   No Harmony patches[/color], uses only mission and campaign events.
 
 [color=#ffff00][size=4]Requirements[/size][/color]
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for changing the settings in game.
 
 [color=#ffff00][size=4]Installation[/size][/color]
-Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
-Advisable to use [color=#ffd966]7zip[/color] to extract archive.
-Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
-Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
 
 [color=#ffff00][size=4]Found a problem?[/size][/color]
-Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
-Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]HealingOnKillBasedOnMedicineSkill[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]HealingOnKillBasedOnMedicineSkill[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
-[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
-[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
-Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
 [color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill]https://github.com/tadastalalas/HealingOnKillBasedOnMedicineSkill[/url]
 [color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
