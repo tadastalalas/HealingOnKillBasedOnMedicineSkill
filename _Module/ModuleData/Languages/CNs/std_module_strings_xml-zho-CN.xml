@@ -4,37 +4,37 @@
 		<tag language="简体中文" />
 	</tags>
 	<strings>
-		<string id="HOKBOMS_93u1X" text="{HERO} 击倒了 {AFFECTED_AGENT}。恢复了 {HEAL_AMOUNT} 点生命值。" />
-		<string id="HOKBOMS_WxWoy" text="根据医疗技能杀敌后治疗" />
-		<string id="HOKBOMS_mfxHR" text="主要修改设置" />
-		<string id="HOKBOMS_qwsYu" text="治疗被杀死的敌人" />
-		<string id="HOKBOMS_YikUB" text="启用/禁用此修改。{newline}击倒英雄治疗 x2；击杀（而非仅击晕）再额外 x2。[默认：启用]" />
-		<string id="HOKBOMS_UkXap" text="医疗技能门槛" />
-		<string id="HOKBOMS_d0Tuf" text="治疗停止增加时的最大医疗技能。{newline}在此技能等级下，英雄将通过下面的“最大治疗量”设置进行治疗。[默认值：300]" />
-		<string id="HOKBOMS_ccEcT" text="最大治疗量" />
-		<string id="HOKBOMS_WvB9h" text="达到“医疗技能阈值”时的基础治疗量（乘数之前）。英雄/NPC 乘数、击倒英雄（x2）和击杀（x2）在此基础上叠加，可能超过此值。[默认值：10]" />
-		<string id="HOKBOMS_9d2gl" text="在屏幕上显示英雄对决英雄的通知" />
-		<string id="HOKBOMS_DnQYP" text="当任何英雄击倒另一个英雄时显示屏幕通知。[默认：启用]" />
-		<string id="HOKBOMS_RTLLF" text="医疗技能进度调整" />
-		<string id="HOKBOMS_Lc0vb" text="治疗时获得医学经验" />
-		<string id="HOKBOMS_3gKf6" text="游戏中所有存活的英雄在战斗后治疗伤口时，都会获得医疗技能经验。[默认：启用]" />
-		<string id="HOKBOMS_jqX8e" text="使用学习率修改器" />
-		<string id="HOKBOMS_bZ2sg" text="计算出的经验会经过英雄的学习率（专注/属性），并像原版一样同时给予角色等级经验。禁用时将跳过学习率和角色等级经验；全局经验倍率仍然生效。[默认：启用]" />
+		<string id="HOKBOMS_93u1X" text="{HERO}击倒了{AFFECTED_AGENT}。恢复了{HEAL_AMOUNT}点生命值。" />
+		<string id="HOKBOMS_WxWoy" text="基于医术的击杀回血" />
+		<string id="HOKBOMS_mfxHR" text="主要修改设定" />
+		<string id="HOKBOMS_qwsYu" text="击杀敌人时回血" />
+		<string id="HOKBOMS_YikUB" text="启用／停用此修改。{newline}击倒英雄回血 ×2；击杀（而非仅击倒）再额外 ×2。[ 预设：启用 ]" />
+		<string id="HOKBOMS_UkXap" text="医术门槛" />
+		<string id="HOKBOMS_d0Tuf" text="回血量不再增加时的医术上限。{newline}达到此技能等级时，英雄会依下方「最大回血量」设定回血。[ 预设：300 ]" />
+		<string id="HOKBOMS_ccEcT" text="最大回血量" />
+		<string id="HOKBOMS_WvB9h" text="达到「医术门槛」时的基础回血量（倍率之前）。英雄／NPC 倍率、击倒英雄（×2）与直接击杀（×2）会叠加在其上，可能超过此值。[ 预设：10 ]" />
+		<string id="HOKBOMS_9d2gl" text="显示英雄对英雄的萤幕通知" />
+		<string id="HOKBOMS_DnQYP" text="任何英雄击倒另一名英雄时，显示萤幕通知。[ 预设：启用 ]" />
+		<string id="HOKBOMS_RTLLF" text="医术成长调整" />
+		<string id="HOKBOMS_Lc0vb" text="治疗时获得医术经验" />
+		<string id="HOKBOMS_3gKf6" text="游戏中每位存活的英雄，在战后治疗伤势时都会获得医术经验。[ 预设：启用 ]" />
+		<string id="HOKBOMS_jqX8e" text="使用学习速率修正" />
+		<string id="HOKBOMS_bZ2sg" text="计算出的经验会经过英雄的学习速率（专精／属性），并如同原版一样同时给予角色等级经验。停用时会略过学习速率与角色等级经验；全域经验倍率仍然生效。[ 预设：启用 ]" />
 		<string id="HOKBOMS_73qfZ" text="经验百分比除数" />
-		<string id="HOKBOMS_QJk86" text="（医术门槛 / 当前英雄医术）/ 经验百分比除数 = 英雄医术获得经验的百分比。[默认值：200]" />
+		<string id="HOKBOMS_QJk86" text="（医术门槛 ÷ 该英雄目前的医术）÷ 经验百分比除数 = 该英雄医术可获得经验的百分比。[ 预设：200 ]" />
 		<string id="HOKBOMS_Mxph1" text="每小时最大经验（%）" />
-		<string id="HOKBOMS_Mxph2" text="将每小时获得的医术经验限制为一个技能等级的此百分比。防止医术极低的英雄每小时提升多个等级。[默认值：10]" />
-		<string id="HOKBOMS_AYLgG" text="至少恢复 1 点生命值" />
-		<string id="HOKBOMS_2fbFj" text="即使英雄的医疗技能太低，也能至少治愈 1 点生命值。[默认：启用]" />
-		<string id="HOKBOMS_5MPXR" text="主角治疗倍数" />
-		<string id="HOKBOMS_q46Oj" text="主角的治疗量将乘以该数字。它乘以计算出的浮点数，但尚未四舍五入，因此当医疗技能较低时，治疗量增加将不大。覆盖上面的[最大治疗量]滑块。[默认值：1]" />	
-		<string id="HOKBOMS_2DtDS" text="NPC英雄的治疗倍数" />	
-		<string id="HOKBOMS_hoh62" text="NPC 英雄的治疗量将乘以该数字。它乘以计算出的浮点数，但尚未四舍五入，因此当医疗技能较低时，治疗量增加将不大。覆盖上面的 [最大治疗量] 滑块。[默认值：2]" />
-		<string id="HOKBOMS_Hb7qLx2" text="在生命条旁显示治疗量" />
-		<string id="HOKBOMS_Hb9wTn4" text="在生命条旁显示你的英雄恢复了多少生命值 (+X)，即游戏显示所受伤害的位置。[默认：启用]" />
+		<string id="HOKBOMS_Mxph2" text="把每小时获得的医术经验，限制在一个技能等级的此百分比以内，避免医术极低的英雄每小时连升好几级。[ 预设：10 ]" />
+		<string id="HOKBOMS_AYLgG" text="至少回复 1 点生命值" />
+		<string id="HOKBOMS_2fbFj" text="即使英雄的医术太低，也至少回复 1 点生命值。[ 预设：启用 ]" />
+		<string id="HOKBOMS_5MPXR" text="主角回血倍率" />
+		<string id="HOKBOMS_q46Oj" text="主角的回血量会乘以此数值。它乘的是尚未四舍五入的计算浮点数，因此医术较低时，回血量的增加不会太明显。会覆盖上方的「最大回血量」滑杆。[ 预设：1 ]" />	
+		<string id="HOKBOMS_2DtDS" text="NPC 英雄回血倍率" />	
+		<string id="HOKBOMS_hoh62" text="NPC 英雄的回血量会乘以此数值。它乘的是尚未四舍五入的计算浮点数，因此医术较低时，回血量的增加不会太明显。会覆盖上方的「最大回血量」滑杆。[ 预设：2 ]" />
+		<string id="HOKBOMS_Hb7qLx2" text="在生命条旁显示回血量" />
+		<string id="HOKBOMS_Hb9wTn4" text="在生命条旁显示你的英雄回复了多少生命值（+X），即游戏显示所受伤害的位置。[ 预设：启用 ]" />
 		<string id="HOKBOMS_Pz3kRv8" text="+{HEAL_AMOUNT}" />
 		<string id="HOKBOMS_Tq7cR2x" text="技术设定" />
 		<string id="HOKBOMS_Lg4mWb9" text="除错日志" />
-		<string id="HOKBOMS_h8ZpK3v" text="将治疗和医疗经验的详细信息写入模组 logs 文件夹中的日志文件（仅限英文）。[默认：禁用]" />
+		<string id="HOKBOMS_h8ZpK3v" text="将回血与医术经验的详细资讯写入模组 logs 文件夹中的日志文件（仅限英文）。[ 预设：停用 ]" />
 	</strings>
 </base>
