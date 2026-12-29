@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,42 +12,40 @@ namespace HealingOnKillBasedOnMedicineSkill.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
     #region Main modification settings
-    internal static bool EnableHealingOnEnemyKill => _useMcm ? McmEnableHealingOnEnemyKill() : _xml.MainModificationSettings.EnableHealingOnEnemyKill;
+    internal static bool EnableHealingOnEnemyKill => _mcm != null ? _mcm.EnableHealingOnEnemyKill() : _xml.MainModificationSettings.EnableHealingOnEnemyKill;
 
-    internal static bool EnableMinimumHealingOfOneHealth => _useMcm ? McmEnableMinimumHealingOfOneHealth() : _xml.MainModificationSettings.EnableMinimumHealingOfOneHealth;
+    internal static bool EnableMinimumHealingOfOneHealth => _mcm != null ? _mcm.EnableMinimumHealingOfOneHealth() : _xml.MainModificationSettings.EnableMinimumHealingOfOneHealth;
 
-    internal static int MaxMedSkillThreshold => _useMcm ? McmMaxMedSkillThreshold() : _xml.MainModificationSettings.MaxMedSkillThreshold;
+    internal static int MaxMedSkillThreshold => _mcm != null ? _mcm.MaxMedSkillThreshold() : _xml.MainModificationSettings.MaxMedSkillThreshold;
 
-    internal static int MaxHpToHeal => _useMcm ? McmMaxHpToHeal() : _xml.MainModificationSettings.MaxHpToHeal;
+    internal static int MaxHpToHeal => _mcm != null ? _mcm.MaxHpToHeal() : _xml.MainModificationSettings.MaxHpToHeal;
 
-    internal static bool ShowWhenHeroKillsAnotherHero => _useMcm ? McmShowWhenHeroKillsAnotherHero() : _xml.MainModificationSettings.ShowWhenHeroKillsAnotherHero;
+    internal static bool ShowWhenHeroKillsAnotherHero => _mcm != null ? _mcm.ShowWhenHeroKillsAnotherHero() : _xml.MainModificationSettings.ShowWhenHeroKillsAnotherHero;
 
-    internal static int MainHeroHealingMultiplier => _useMcm ? McmMainHeroHealingMultiplier() : _xml.MainModificationSettings.MainHeroHealingMultiplier;
+    internal static int MainHeroHealingMultiplier => _mcm != null ? _mcm.MainHeroHealingMultiplier() : _xml.MainModificationSettings.MainHeroHealingMultiplier;
 
-    internal static int NpcHeroesHealingMultiplier => _useMcm ? McmNpcHeroesHealingMultiplier() : _xml.MainModificationSettings.NpcHeroesHealingMultiplier;
+    internal static int NpcHeroesHealingMultiplier => _mcm != null ? _mcm.NpcHeroesHealingMultiplier() : _xml.MainModificationSettings.NpcHeroesHealingMultiplier;
 
-    internal static bool ShowHealingNextToHealthBar => _useMcm ? McmShowHealingNextToHealthBar() : _xml.MainModificationSettings.ShowHealingNextToHealthBar;
+    internal static bool ShowHealingNextToHealthBar => _mcm != null ? _mcm.ShowHealingNextToHealthBar() : _xml.MainModificationSettings.ShowHealingNextToHealthBar;
     #endregion
 
     #region Medicine skill progression adjustments
-    internal static bool AllHeroesReceiveMedicineExpWhenWounded => _useMcm ? McmAllHeroesReceiveMedicineExpWhenWounded() : _xml.MedicineSkillProgressionAdjustments.AllHeroesReceiveMedicineExpWhenWounded;
+    internal static bool AllHeroesReceiveMedicineExpWhenWounded => _mcm != null ? _mcm.AllHeroesReceiveMedicineExpWhenWounded() : _xml.MedicineSkillProgressionAdjustments.AllHeroesReceiveMedicineExpWhenWounded;
 
-    internal static bool UseLearningRateModifier => _useMcm ? McmUseLearningRateModifier() : _xml.MedicineSkillProgressionAdjustments.UseLearningRateModifier;
+    internal static bool UseLearningRateModifier => _mcm != null ? _mcm.UseLearningRateModifier() : _xml.MedicineSkillProgressionAdjustments.UseLearningRateModifier;
 
-    internal static int ExpPercentageDivisor => _useMcm ? McmExpPercentageDivisor() : _xml.MedicineSkillProgressionAdjustments.ExpPercentageDivisor;
+    internal static int ExpPercentageDivisor => _mcm != null ? _mcm.ExpPercentageDivisor() : _xml.MedicineSkillProgressionAdjustments.ExpPercentageDivisor;
 
-    internal static int MaxExpPercentPerHour => _useMcm ? McmMaxExpPercentPerHour() : _xml.MedicineSkillProgressionAdjustments.MaxExpPercentPerHour;
+    internal static int MaxExpPercentPerHour => _mcm != null ? _mcm.MaxExpPercentPerHour() : _xml.MedicineSkillProgressionAdjustments.MaxExpPercentPerHour;
     #endregion
 
     #region Technical settings
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
     #endregion
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
@@ -57,14 +53,14 @@ internal static class ModSettings
     // Called on every game start (campaign and custom battle).
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
+            if (mcm.HasSettings())
             {
-                _useMcm = true;
+                _mcm = mcm;
                 return;
             }
 
@@ -73,61 +69,6 @@ internal static class ModSettings
 
         _xml = LoadFromFile();
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmEnableHealingOnEnemyKill() => MCMSettings.Instance?.EnableHealingOnEnemyKill ?? ModConfiguration.EnableHealingOnEnemyKillDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmEnableMinimumHealingOfOneHealth() => MCMSettings.Instance?.EnableMinimumHealingOfOneHealth ?? ModConfiguration.EnableMinimumHealingOfOneHealthDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmMaxMedSkillThreshold() => MCMSettings.Instance?.MaxMedSkillThreshold ?? ModConfiguration.MaxMedSkillThresholdDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmMaxHpToHeal() => MCMSettings.Instance?.MaxHPToHeal ?? ModConfiguration.MaxHpToHealDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowWhenHeroKillsAnotherHero() => MCMSettings.Instance?.ShowWhenHeroKillsAnotherHero ?? ModConfiguration.ShowWhenHeroKillsAnotherHeroDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmMainHeroHealingMultiplier() => MCMSettings.Instance?.MainHeroeHealingMultiplier ?? ModConfiguration.MainHeroHealingMultiplierDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmNpcHeroesHealingMultiplier() => MCMSettings.Instance?.NPCHeroesHealingMultiplier ?? ModConfiguration.NpcHeroesHealingMultiplierDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowHealingNextToHealthBar() => MCMSettings.Instance?.ShowHealingNextToHealthBar ?? ModConfiguration.ShowHealingNextToHealthBarDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmAllHeroesReceiveMedicineExpWhenWounded() => MCMSettings.Instance?.AllHeroesRecieveMedicineExpWhenWounded ?? ModConfiguration.AllHeroesReceiveMedicineExpWhenWoundedDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmUseLearningRateModifier() => MCMSettings.Instance?.UseLearningRateModifier ?? ModConfiguration.UseLearningRateModifierDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmExpPercentageDivisor() => MCMSettings.Instance?.ExpPercentageDivisor ?? ModConfiguration.ExpPercentageDivisorDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmMaxExpPercentPerHour() => MCMSettings.Instance?.MaxExpPercentPerHour ?? ModConfiguration.MaxExpPercentPerHourDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     private static ModConfiguration LoadFromFile()
     {
